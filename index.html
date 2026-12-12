@@ -31,7 +31,7 @@
         "@id": "https://maisoneditionhakvision.arenalse22.workers.dev/#website",
         "name": "Hakvision Éditions",
         "url": "https://maisoneditionhakvision.arenalse22.workers.dev",
-        "description": "Maison d'édition afrofuturiste fondée à Paris par Merveil Hakeem Dianzenza, Le Roi de l'Afrofuturisme.",
+        "description": "Maison d'édition afrofuturiste fondée à Paris par Merveil Hakeem Dianzenza, Fondateur de Hakvision Éditions.",
         "inLanguage": "fr",
         "publisher": {"@id": "https://maisoneditionhakvision.arenalse22.workers.dev/#organization"},
         "potentialAction": {
@@ -1029,44 +1029,39 @@
 
   </style>
   <link rel="stylesheet" href="site-polish.css">
+  <link rel="stylesheet" href="edition.css">
+  <script defer src="edition.min.js"></script>
 </head>
 <body>
+  <a class="ed-skip" href="#lecture">Aller au contenu</a>
+  <div class="ed-note">Prix Dianzenza 2026 · <a href="prix-litteraires.html">Jeancy Lembi, lauréat de la première édition</a></div>
+  <header class="ed-top"><div class="ed-bar">
+    <a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a>
+    <button class="ed-toggle" type="button" aria-expanded="false" aria-controls="ed-menu">Menu</button>
+    <nav id="ed-menu" aria-label="Navigation principale">
+      <a href="livres.html">Livres</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="bio.html">Le fondateur</a>
+      <a href="prix-litteraires.html">Prix littéraires</a>
+      <a href="papa-masambukidi.html">Masambukidi</a>
+      <a href="press.html">Presse</a>
+      <a href="contact.html">Contact</a>
+      <a class="ed-send" href="index.html#soumettre">Proposer un manuscrit</a>
+    </nav>
+  </div></header>
+  <div id="lecture" tabindex="-1"></div>
 
   <!-- Cursor glow -->
   <div class="cursor-glow" id="cursorGlow"></div>
 
   <!-- ══ ANNOUNCEMENT BAR ══ -->
-  <div class="announcement">
-    Prix Dianzenza 2026 · Lauréat&nbsp;: <strong>Jeancy Lembi</strong> &nbsp;·&nbsp;
-    <a href="prix-litteraires.html">Voir le verdict officiel</a>
-  </div>
+  
 
   <!-- ══ HEADER ══ -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="wordmark">
-        <span class="wordmark-main">Hakvision Éditions</span>
-        <span class="wordmark-sub">Maison d'édition · Paris</span>
-      </a>
-
-      <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="siteNav">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-
-      <nav class="site-nav" id="siteNav">
-        <a href="livres.html">Livres</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="bio.html">Biographie</a>
-        <a href="prix-litteraires.html">Prix Littéraires</a>
-        <a href="papa-masambukidi.html">Masambukidi</a>
-        <a href="press.html">Presse</a>
-        <a href="contact.html">Contact</a>
-        <a href="#soumettre" class="nav-submit">Soumettre un manuscrit</a>
-      </nav>
-    </div>
-  </header>
+  
 
   <!-- ══════════════ HÉRO ══════════════ -->
+  <main>
   <section class="hero" id="hero">
     <div class="hero-layout">
       <div class="hero-copy">
@@ -1086,8 +1081,8 @@
           <span>Essais</span>
         </div>
         <div class="hero-ctas reveal reveal-d3">
-          <a class="btn-primary" href="catalogue.html">
-            <i class="fa-solid fa-book-open" style="font-size:.8rem;" aria-hidden="true"></i> Explorer le catalogue
+          <a class="btn-primary" href="livres.html">
+            <i class="fa-solid fa-book-open" style="font-size:.8rem;" aria-hidden="true"></i> Explorer la bibliothèque
           </a>
           <a class="btn-ghost" href="#soumettre">Proposer un manuscrit</a>
         </div>
@@ -1196,7 +1191,7 @@
           <p class="book-desc">L'odyssée de Kwatulendu dans une Afrique en guerre contre l'oubli. Une épopée spirituelle, géopolitique et mythologique de 634 pages.</p>
           <div class="book-actions">
             <a class="book-buy" href="https://payhip.com/b/MuQHP" target="_blank">
-              <i class="fa-solid fa-cart-shopping" style="font-size:.76rem;"></i> Acheter · 10,49€
+              <i class="fa-solid fa-cart-shopping" style="font-size:.76rem;"></i> Acheter · 10,49 €
             </a>
             <a class="book-more" href="katiopa.html">
               Détails <i class="fa-solid fa-arrow-right" style="font-size:.68rem;"></i>
@@ -1210,7 +1205,7 @@
           </div>
           <p class="book-genre">Récit autobiographique · 78 pages</p>
           <h3 class="book-title">Un Écrivain à Kinshasa</h3>
-          <p class="book-desc">Chroniques intimes d'un retour aux sources entre exil parisien et racines congolaises. Une renaissance identitaire bouleversante.</p>
+          <p class="book-desc">Chroniques intimes d'un retour aux sources entre exil parisien et racines congolaises. Que reste-t-il du pays que l’on a quitté ?</p>
           <div class="book-actions">
             <a class="book-buy" href="https://www.amazon.fr/ÉCRIVAIN-KINSHASA-Chroniques-Retour-Sources/dp/B0G395KMWX" target="_blank">
               <i class="fab fa-amazon" style="font-size:.76rem;"></i> Amazon
@@ -1304,7 +1299,7 @@
       </div>
 
       <div class="portrait-text">
-        <p class="section-label reveal">Fondateur &amp; Directeur éditorial</p>
+        <p class="section-label reveal">Fondateur et directeur éditorial</p>
         <p class="portrait-intro reveal reveal-d1">
           Merveil Hakeem Dianzenza, écrivain, réalisateur, éditeur. Une voix singulière ancrée à Paris.
         </p>
@@ -1320,15 +1315,15 @@
           </div>
           <div class="portrait-event">
             <span class="event-year">2026</span>
-            <span class="event-text">Création du Prix Dianzenza · 1ère édition</span>
+            <span class="event-text">Création du Prix Dianzenza · 1ʳᵉ édition</span>
           </div>
           <div class="portrait-event">
             <span class="event-year">2024</span>
-            <span class="event-text">Publication de KATIØPA (634 pages)</span>
+            <span class="event-text">KATIØPA, roman afrofuturiste de 634 pages</span>
           </div>
           <div class="portrait-event">
             <span class="event-year">2024</span>
-            <span class="event-text">Fondation de Hakvision Éditions, Paris</span>
+            <span class="event-text">Fondation de la maison Hakvision Éditions, Paris</span>
           </div>
         </div>
 
@@ -1354,9 +1349,9 @@
         </h2>
         <div class="section-rule reveal reveal-d1"></div>
         <p class="prix-announcement reveal reveal-d2">
-          La Maison Hakvision Éditions a le plaisir d'annoncer le verdict officiel du <strong>Prix Littéraire Dianzenza 2026</strong>. Après examen de l'ensemble des textes reçus, le jury a désigné <strong>Jeancy Lembi</strong> comme lauréat officiel de cette première édition, consacrée au thème « Imaginer le futur du Congo ».
+          Le jury a décerné le <strong>Prix littéraire Dianzenza 2026</strong> à <strong>Jeancy Lembi</strong>. Cette première édition avait pour thème « Imaginer le futur du Congo ».
           <br><br>
-          Nous adressons nos félicitations à tous les participants. Le Prix Dianzenza reviendra avec une prochaine édition.
+          Nous remercions toutes les autrices et tous les auteurs qui ont envoyé leur texte.
         </p>
         <div class="reveal reveal-d3" style="display:flex; gap:12px; flex-wrap:wrap;">
           <a class="btn-primary" href="prix-litteraires.html">
@@ -1394,7 +1389,7 @@
       </div>
 
       <p class="section-lead reveal reveal-d1" style="max-width:720px; margin-bottom:36px;">
-        SEFA Togo est une association humanitaire implantée au Togo, menant des actions de solidarité et de développement culturel en Afrique de l'Ouest : distribution de fournitures scolaires, ateliers éducatifs, soutien aux communautés locales. Merveil Hakeem Dianzenza en est le superviseur. Ses missions de terrain s'étendent aussi à la République Démocratique du Congo, avec des ateliers littéraires et culturels auprès des jeunes congolais à Kinshasa.
+        SEFA Togo est une association humanitaire implantée au Togo, menant des actions de solidarité et de développement culturel en Afrique de l'Ouest : distribution de fournitures scolaires, ateliers éducatifs, soutien aux communautés locales. Merveil Hakeem Dianzenza en est le superviseur. Ses missions de terrain s'étendent aussi à la République démocratique du Congo, avec des ateliers littéraires et culturels auprès des jeunes Congolais à Kinshasa.
       </p>
 
       <div class="sefa-home-grid reveal reveal-d2">
@@ -1430,7 +1425,7 @@
           <img src="kinshasa_ecoles_2.jpg" alt="Merveil Hakeem Dianzenza avec des élèves à Kinshasa" loading="lazy">
           <div class="sefa-home-photo-caption">
             <span class="sefa-home-tag">Kinshasa</span><br>
-            Atelier littéraire et culturel avec les jeunes congolais
+            Atelier littéraire et culturel avec les jeunes Congolais
           </div>
         </div>
         <div class="sefa-home-photo">
@@ -1466,10 +1461,10 @@
         </h2>
         <div class="section-rule reveal reveal-d1"></div>
         <p class="submit-intro reveal reveal-d2">
-          Hakvision Éditions est à la recherche de voix nouvelles, authentiques, portées par une vision du continent africain.
+          Nous recherchons des voix nouvelles qui racontent l’Afrique, son histoire et ses futurs possibles.
         </p>
         <p class="submit-body reveal reveal-d2">
-          Nous publions des œuvres qui ont quelque chose à dire, pas des œuvres qui cherchent à plaire. Si vous portez un texte qui interroge, qui révèle, qui ouvre un horizon nouveau, <strong>soumettez-le</strong>. Nous vous répondrons.
+          Envoyez-nous votre texte et présentez-nous votre projet en quelques lignes. Vous trouverez ci-dessous les formats acceptés et nos délais de réponse.
         </p>
 
         <div class="submit-conditions reveal reveal-d3">
@@ -1479,15 +1474,15 @@
           </div>
           <div class="submit-cond">
             <span class="submit-cond-key">Format</span>
-            <span class="submit-cond-val">PDF, DOCX, ODT · 5 Mo maximum. Minimum 30 pages.</span>
+            <span class="submit-cond-val">PDF, DOCX, ODT · 5 Mo maximum. Au moins 30 pages.</span>
           </div>
           <div class="submit-cond">
             <span class="submit-cond-key">Profils</span>
-            <span class="submit-cond-val">Auteurs africains (RDC, Congo-B, diaspora) et francophones. Tout niveau d'expérience.</span>
+            <span class="submit-cond-val">Autrices et auteurs d’Afrique, de la diaspora et de la francophonie, avec ou sans publication antérieure.</span>
           </div>
           <div class="submit-cond">
             <span class="submit-cond-key">Réponse</span>
-            <span class="submit-cond-val">Accusé de réception sous 48h. Réponse éditoriale sous 30 à 60 jours.</span>
+            <span class="submit-cond-val">Accusé de réception sous 48 h. Réponse éditoriale dans un délai de 30 à 60 jours.</span>
           </div>
           <div class="submit-cond">
             <span class="submit-cond-key">Droits</span>
@@ -1575,63 +1570,15 @@
   </section>
 
   <!-- ══════════════ FOOTER ══════════════ -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-top">
-
-        <div class="footer-brand">
-          <p class="footer-wordmark">Hakvision Éditions</p>
-          <p class="footer-tagline">Maison d'édition afrofuturiste · Paris</p>
-          <p class="footer-about">Œuvres littéraires, prix et initiatives culturelles fondées par Merveil Hakeem Dianzenza. De Paris au Congo, pour l'Afrique de demain.</p>
-          <div class="footer-socials">
-            <a class="footer-social" href="https://www.instagram.com/hakaymrv243_" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a class="footer-social" href="https://whatsapp.com/channel/0029VbAcPGiKbYMMh7zlNR43" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            <a class="footer-social" href="https://www.amazon.fr/Merveil-Hakeem-Dianzenza/e/B0FK2YHPP7" target="_blank" title="Amazon"><i class="fab fa-amazon"></i></a>
-            <a class="footer-social" href="mailto:arenalse22@gmail.com" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
-          </div>
-        </div>
-
-        <div>
-          <p class="footer-col-title">Publications</p>
-          <ul class="footer-links">
-            <li><a href="katiopa.html">KATIØPA</a></li>
-            <li><a href="livres.html">Tous les livres</a></li>
-            <li><a href="catalogue.html">Catalogue</a></li>
-            <li><a href="papa-masambukidi.html">Papa Masambukidi</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <p class="footer-col-title">Maison</p>
-          <ul class="footer-links">
-            <li><a href="bio.html">Biographie</a></li>
-            <li><a href="#engagement">SEFA Togo</a></li>
-            <li><a href="prix-litteraires.html">Prix Dianzenza</a></li>
-            <li><a href="press.html">Espace presse</a></li>
-            <li><a href="okapiplay.html">OkapiPlay</a></li>
-            <li><a href="#soumettre">Soumettre un manuscrit</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <p class="footer-col-title">Contact</p>
-          <ul class="footer-links">
-            <li><a href="contact.html">Nous écrire</a></li>
-            <li><a href="mailto:arenalse22@gmail.com">arenalse22@gmail.com</a></li>
-            <li><a href="https://whatsapp.com/channel/0029VbAcPGiKbYMMh7zlNR43" target="_blank">Canal WhatsApp</a></li>
-          </ul>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-copy">
-          © 2026 Merveil Hakeem Dianzenza · Hakvision Éditions. Tous droits réservés.
-          <a href="mentions-legales.html">Mentions légales</a>
-        </p>
-        <span class="footer-stamp">Afrofuturisme Congolais</span>
-      </div>
+  </main>
+  <footer class="ed-foot">
+    <div class="ed-columns">
+      <div><a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a><p>Des voix africaines, de Paris à Kinshasa. Romans, récits, biographies et essais.</p></div>
+      <div><b>Lire</b><a href="livres.html">Nos livres</a><a href="catalogue.html">Catalogue</a><a href="livres.html#a-venir">À paraître</a><a href="papa-masambukidi.html">Masambukidi</a></div>
+      <div><b>La maison</b><a href="bio.html">Le fondateur</a><a href="prix-litteraires.html">Prix littéraires</a><a href="index.html#engagement">Engagements</a><a href="okapiplay.html">OkapiPlay</a></div>
+      <div><b>Échanger</b><a href="index.html#soumettre">Proposer un manuscrit</a><a href="press.html">Espace presse</a><a href="contact.html">Contact</a><a href="mailto:arenalse22@gmail.com">Écrire à la maison</a></div>
     </div>
+    <div class="ed-base"><span>© 2026 Merveil Hakeem Dianzenza · Hakvision Éditions. Tous droits réservés.</span><a href="https://www.instagram.com/hakaymrv243_">Instagram</a><a href="https://whatsapp.com/channel/0029VbAcPGiKbYMMh7zlNR43">WhatsApp</a><a href="https://www.amazon.fr/Merveil-Hakeem-Dianzenza/e/B0FK2YHPP7">Amazon</a><a href="mentions-legales.html">Mentions légales</a></div>
   </footer>
 
   <!-- Lightbox photos SEFA Togo / Kinshasa -->
@@ -1640,98 +1587,70 @@
     <img id="hvLightboxImg" src="" alt="">
     <p class="hv-lightbox-caption" id="hvLightboxCaption"></p>
   </div>
-  <script>
-  !function(){
-    var lb = document.getElementById('hvLightbox');
-    var lbImg = document.getElementById('hvLightboxImg');
-    var lbCaption = document.getElementById('hvLightboxCaption');
-    var lbClose = document.getElementById('hvLightboxClose');
-    if(!lb) return;
-    function openLightbox(img){
-      lbImg.src = img.getAttribute('src');
-      lbImg.alt = img.getAttribute('alt') || '';
-      var cap = img.closest('.sefa-home-photo');
-      cap = cap ? cap.querySelector('.sefa-home-photo-caption') : null;
-      lbCaption.textContent = cap ? cap.textContent.trim() : '';
-      lb.classList.add('open');
-    }
-    function closeLightbox(){ lb.classList.remove('open'); lbImg.src=''; }
-    document.querySelectorAll('.sefa-home-photo img').forEach(function(img){
-      img.addEventListener('click', function(){ openLightbox(img); });
-    });
-    lbClose.addEventListener('click', closeLightbox);
-    lb.addEventListener('click', function(e){ if(e.target === lb) closeLightbox(); });
-    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLightbox(); });
-  }();
-  </script>
+  <script>!function(){
+var lb = document.getElementById('hvLightbox');
+var lbImg = document.getElementById('hvLightboxImg');
+var lbCaption = document.getElementById('hvLightboxCaption');
+var lbClose = document.getElementById('hvLightboxClose');
+if(!lb) return;
+function openLightbox(img){
+lbImg.src = img.getAttribute('src');
+lbImg.alt = img.getAttribute('alt') || '';
+var cap = img.closest('.sefa-home-photo');
+cap = cap ? cap.querySelector('.sefa-home-photo-caption') : null;
+lbCaption.textContent = cap ? cap.textContent.trim() : '';
+lb.classList.add('open');
+}
+function closeLightbox(){ lb.classList.remove('open'); lbImg.src=''; }
+document.querySelectorAll('.sefa-home-photo img').forEach(function(img){
+img.addEventListener('click', function(){ openLightbox(img); });
+});
+lbClose.addEventListener('click', closeLightbox);
+lb.addEventListener('click', function(e){ if(e.target === lb) closeLightbox(); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLightbox(); });
+}();</script>
 
-  <script>
-    // Nav mobile
-    const burger = document.getElementById('navBurger');
-    const nav    = document.getElementById('siteNav');
-    if (burger && nav) {
-      const setMenuOpen = open => {
-        nav.classList.toggle('open', open);
-        burger.setAttribute('aria-expanded', String(open));
-        burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
-      };
-      burger.addEventListener('click', () => setMenuOpen(!nav.classList.contains('open')));
-      nav.addEventListener('click', e => {
-        if (e.target.closest('a')) setMenuOpen(false);
-      });
-      document.addEventListener('click', e => {
-        if (!burger.contains(e.target) && !nav.contains(e.target))
-          setMenuOpen(false);
-      });
-    }
-
-    // Scroll reveal
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.07 });
-    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-    // ── Cursor spotlight ──
-    (function(){
-      var glow = document.getElementById('cursorGlow');
-      if(!glow) return;
-      document.addEventListener('mousemove', function(e){
-        glow.style.left = e.clientX + 'px';
-        glow.style.top  = e.clientY + 'px';
-      });
-    })();
-
-    // ── Compteurs animés sur les colophon vals ──
-    (function(){
-      function animCount(el, target, dur){
-        var start = null;
-        var isNum = !isNaN(parseInt(target));
-        if(!isNum) return;
-        var from = 0, to = parseInt(target);
-        function step(ts){
-          if(!start) start = ts;
-          var prog = Math.min((ts - start) / dur, 1);
-          var ease = 1 - Math.pow(1 - prog, 3);
-          el.textContent = Math.round(from + (to - from) * ease);
-          if(prog < 1) requestAnimationFrame(step);
-          else el.textContent = target;
-        }
-        requestAnimationFrame(step);
-      }
-      var counters = document.querySelectorAll('.colophon-val, .stat-number');
-      var countObs = new IntersectionObserver(function(entries){
-        entries.forEach(function(e){
-          if(e.isIntersecting){
-            var el = e.target;
-            var orig = el.textContent.trim();
-            animCount(el, orig, 1400);
-            countObs.unobserve(el);
-          }
-        });
-      }, {threshold: .5});
-      counters.forEach(function(c){ countObs.observe(c); });
-    })();
-  </script>
+  <script>const obs = new IntersectionObserver(entries => {
+entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.07 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+(function(){
+var glow = document.getElementById('cursorGlow');
+if(!glow) return;
+document.addEventListener('mousemove', function(e){
+glow.style.left = e.clientX + 'px';
+glow.style.top  = e.clientY + 'px';
+});
+})();
+(function(){
+function animCount(el, target, dur){
+var start = null;
+var isNum = !isNaN(parseInt(target));
+if(!isNum) return;
+var from = 0, to = parseInt(target);
+function step(ts){
+if(!start) start = ts;
+var prog = Math.min((ts - start) / dur, 1);
+var ease = 1 - Math.pow(1 - prog, 3);
+el.textContent = Math.round(from + (to - from) * ease);
+if(prog < 1) requestAnimationFrame(step);
+else el.textContent = target;
+}
+requestAnimationFrame(step);
+}
+var counters = document.querySelectorAll('.colophon-val, .stat-number');
+var countObs = new IntersectionObserver(function(entries){
+entries.forEach(function(e){
+if(e.isIntersecting){
+var el = e.target;
+var orig = el.textContent.trim();
+animCount(el, orig, 1400);
+countObs.unobserve(el);
+}
+});
+}, {threshold: .5});
+counters.forEach(function(c){ countObs.observe(c); });
+})();</script>
   <script>!function(){var b=document.getElementById("waFloatBtn");if(b)b.href="https://wa.me/?text="+encodeURIComponent(document.title+" : "+location.href)}()</script>
   <!-- Universal share button -->
   <div class="hv-share-fab" id="hvShareFab">
@@ -1746,35 +1665,33 @@
       <i class="fa-solid fa-share-nodes"></i> Partager
     </button>
   </div>
-  <script>
-  !function(){
-    var url=location.href,title=document.title;
-    var fab=document.getElementById('hvShareFab');
-    var btn=document.getElementById('hvShareBtn');
-    var menu=document.getElementById('hvShareMenu');
-    if(!btn)return;
-    var enc=encodeURIComponent;
-    document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
-    document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
-    document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
-    document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
-    var cp=document.getElementById('hvShareCopy');
-    cp.addEventListener('click',function(){
-      navigator.clipboard.writeText(url).then(function(){
-        cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
-        setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
-      }).catch(function(){});
-    });
-    btn.addEventListener('click',function(e){
-      e.stopPropagation();
-      if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
-      else{menu.classList.toggle('open');}
-    });
-    document.addEventListener('click',function(e){
-      if(fab&&!fab.contains(e.target))menu.classList.remove('open');
-    });
-  }();
-  </script>
+  <script>!function(){
+var url=location.href,title=document.title;
+var fab=document.getElementById('hvShareFab');
+var btn=document.getElementById('hvShareBtn');
+var menu=document.getElementById('hvShareMenu');
+if(!btn)return;
+var enc=encodeURIComponent;
+document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
+document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
+document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
+document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
+var cp=document.getElementById('hvShareCopy');
+cp.addEventListener('click',function(){
+navigator.clipboard.writeText(url).then(function(){
+cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
+setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
+}).catch(function(){});
+});
+btn.addEventListener('click',function(e){
+e.stopPropagation();
+if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
+else{menu.classList.toggle('open');}
+});
+document.addEventListener('click',function(e){
+if(fab&&!fab.contains(e.target))menu.classList.remove('open');
+});
+}();</script>
   <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(()=>{});}</script>
 </body>
 </html>

@@ -1,8 +1,11 @@
-const CACHE = 'hakvision-v7';
+const CACHE = 'hakvision-v8';
 const PRECACHE = [
   '/',
   '/index.html',
   '/style-shared.css',
+  '/site-polish.css',
+  '/edition.css',
+  '/edition.min.js',
   '/bio.html',
   '/livres.html',
   '/catalogue.html',
@@ -41,7 +44,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k.startsWith('hakvision-') && k !== CACHE).map(k => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });

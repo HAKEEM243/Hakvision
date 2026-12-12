@@ -34,28 +34,29 @@
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="style-shared.css">
+  <link rel="stylesheet" href="edition.css">
+  <script defer src="edition.min.js"></script>
 </head>
 <body>
-  <div class="hv-announcement">Prix Dianzenza 2026 · Lauréat : <strong>Jeancy Lembi</strong> · <a href="prix-litteraires.html">Verdict officiel</a></div>
-  <header class="hv-header">
-    <div class="hv-header-inner">
-      <a href="index.html" class="hv-wordmark">
-        <span class="hv-wordmark-main">Hakvision Éditions</span>
-        <span class="hv-wordmark-sub">Maison d'édition · Paris</span>
-      </a>
-      <button class="hv-burger" id="hvBurger"><i class="fa-solid fa-bars"></i></button>
-      <nav class="hv-nav" id="hvNav">
-        <a href="livres.html" class="active">Livres</a>
-        <a href="catalogue.html" class="">Catalogue</a>
-        <a href="bio.html">Biographie</a>
-        <a href="prix-litteraires.html">Prix Littéraires</a>
-        <a href="papa-masambukidi.html">Masambukidi</a>
-        <a href="press.html">Presse</a>
-        <a href="contact.html">Contact</a>
-        <a href="index.html#soumettre" class="hv-nav-cta">Soumettre un manuscrit</a>
-      </nav>
-    </div>
-  </header>
+  <a class="ed-skip" href="#lecture">Aller au contenu</a>
+  <div class="ed-note">Prix Dianzenza 2026 · <a href="prix-litteraires.html">Jeancy Lembi, lauréat de la première édition</a></div>
+  <header class="ed-top"><div class="ed-bar">
+    <a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a>
+    <button class="ed-toggle" type="button" aria-expanded="false" aria-controls="ed-menu">Menu</button>
+    <nav id="ed-menu" aria-label="Navigation principale">
+      <a href="livres.html">Livres</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="bio.html">Le fondateur</a>
+      <a href="prix-litteraires.html">Prix littéraires</a>
+      <a href="papa-masambukidi.html">Masambukidi</a>
+      <a href="press.html">Presse</a>
+      <a href="contact.html">Contact</a>
+      <a class="ed-send" href="index.html#soumettre">Proposer un manuscrit</a>
+    </nav>
+  </div></header>
+  <div id="lecture" tabindex="-1"></div>
+  
+  
 
   <main>
     <section class="page-hero">
@@ -71,7 +72,7 @@
             <div class="chip"><i class="fa-solid fa-biohazard"></i> Thriller géopolitique</div>
           </div>
           <div class="cta-group" style="margin-top:20px;">
-            <a class="btn primary" href="contact.html"><i class="fas fa-envelope"></i> Commander / En savoir plus</a>
+            <a class="btn primary" href="contact.html"><i class="fas fa-envelope"></i> Contacter la maison</a>
             <a class="btn ghost" href="catalogue.html"><i class="fa-solid fa-book-open"></i> Voir tout le catalogue</a>
           </div>
         </div>
@@ -93,7 +94,7 @@
             <p style="margin-top:14px;">Merveil Hakeem Dianzenza explore les thèmes de la résilience, de l'identité africaine et de la coopération internationale dans ce roman haletant, où la science, la spiritualité et la géopolitique se croisent au bord du gouffre.</p>
             <blockquote class="quote-block" style="margin-top:20px;">Ses larmes étaient noires. Et c'était le début de tout.</blockquote>
             <div class="book-cta" style="margin-top:24px;">
-              <a class="btn primary" href="contact.html"><i class="fas fa-envelope"></i> Commander / En savoir plus</a>
+              <a class="btn primary" href="contact.html"><i class="fas fa-envelope"></i> Contacter la maison</a>
               <a class="btn ghost" href="livres.html"><i class="fa-solid fa-arrow-left"></i> Tous les livres</a>
             </div>
           </div>
@@ -113,22 +114,14 @@
     </section>
   </main>
 
-  <footer class="hv-footer">
-    <div class="hv-footer-inner">
-      <div class="hv-footer-brand">
-        <span class="hv-wordmark-main">Hakvision Éditions</span>
-        <span class="hv-wordmark-sub">Maison d'édition afrofuturiste · Paris</span>
-      </div>
-      <nav class="hv-footer-nav">
-        <a href="index.html">Accueil</a>
-        <a href="livres.html">Livres</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="bio.html">Biographie</a>
-        <a href="prix-litteraires.html">Prix Littéraires</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <p class="hv-footer-copy">© 2026 Hakvision Éditions · Tous droits réservés</p>
+  <footer class="ed-foot">
+    <div class="ed-columns">
+      <div><a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a><p>Des voix africaines, de Paris à Kinshasa. Romans, récits, biographies et essais.</p></div>
+      <div><b>Lire</b><a href="livres.html">Nos livres</a><a href="catalogue.html">Catalogue</a><a href="livres.html#a-venir">À paraître</a><a href="papa-masambukidi.html">Masambukidi</a></div>
+      <div><b>La maison</b><a href="bio.html">Le fondateur</a><a href="prix-litteraires.html">Prix littéraires</a><a href="index.html#engagement">Engagements</a><a href="okapiplay.html">OkapiPlay</a></div>
+      <div><b>Échanger</b><a href="index.html#soumettre">Proposer un manuscrit</a><a href="press.html">Espace presse</a><a href="contact.html">Contact</a><a href="mailto:arenalse22@gmail.com">Écrire à la maison</a></div>
     </div>
+    <div class="ed-base"><span>© 2026 Merveil Hakeem Dianzenza · Hakvision Éditions. Tous droits réservés.</span><a href="https://www.instagram.com/hakaymrv243_">Instagram</a><a href="https://whatsapp.com/channel/0029VbAcPGiKbYMMh7zlNR43">WhatsApp</a><a href="https://www.amazon.fr/Merveil-Hakeem-Dianzenza/e/B0FK2YHPP7">Amazon</a><a href="mentions-legales.html">Mentions légales</a></div>
   </footer>
 
   <!-- Universal share button -->
@@ -144,35 +137,33 @@
       <i class="fa-solid fa-share-nodes"></i> Partager
     </button>
   </div>
-  <script>
-  !function(){
-    var url=location.href,title=document.title;
-    var fab=document.getElementById('hvShareFab');
-    var btn=document.getElementById('hvShareBtn');
-    var menu=document.getElementById('hvShareMenu');
-    if(!btn)return;
-    var enc=encodeURIComponent;
-    document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
-    document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
-    document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
-    document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
-    var cp=document.getElementById('hvShareCopy');
-    cp.addEventListener('click',function(){
-      navigator.clipboard.writeText(url).then(function(){
-        cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
-        setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
-      }).catch(function(){});
-    });
-    btn.addEventListener('click',function(e){
-      e.stopPropagation();
-      if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
-      else{menu.classList.toggle('open');}
-    });
-    document.addEventListener('click',function(e){
-      if(fab&&!fab.contains(e.target))menu.classList.remove('open');
-    });
-  }();
-  </script>
+  <script>!function(){
+var url=location.href,title=document.title;
+var fab=document.getElementById('hvShareFab');
+var btn=document.getElementById('hvShareBtn');
+var menu=document.getElementById('hvShareMenu');
+if(!btn)return;
+var enc=encodeURIComponent;
+document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
+document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
+document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
+document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
+var cp=document.getElementById('hvShareCopy');
+cp.addEventListener('click',function(){
+navigator.clipboard.writeText(url).then(function(){
+cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
+setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
+}).catch(function(){});
+});
+btn.addEventListener('click',function(e){
+e.stopPropagation();
+if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
+else{menu.classList.toggle('open');}
+});
+document.addEventListener('click',function(e){
+if(fab&&!fab.contains(e.target))menu.classList.remove('open');
+});
+}();</script>
   <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>
