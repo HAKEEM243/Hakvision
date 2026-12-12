@@ -148,28 +148,29 @@
       .kp-hero-row, .kp-engage-row { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="edition.css">
+  <script defer src="edition.min.js"></script>
 </head>
 <body class="kp-page">
-  <div class="hv-announcement">Portrait de presse · <strong>Merveil Hakeem Dianzenza</strong> · <a href="press.html">Tout l'espace presse</a></div>
-  <header class="hv-header">
-    <div class="hv-header-inner">
-      <a href="index.html" class="hv-wordmark">
-        <span class="hv-wordmark-main">Hakvision Éditions</span>
-        <span class="hv-wordmark-sub">Maison d'édition · Paris</span>
-      </a>
-      <button class="hv-burger" id="hvBurger"><i class="fa-solid fa-bars"></i></button>
-      <nav class="hv-nav" id="hvNav">
-        <a href="livres.html">Livres</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="bio.html">Biographie</a>
-        <a href="prix-litteraires.html">Prix Littéraires</a>
-        <a href="papa-masambukidi.html">Masambukidi</a>
-        <a href="press.html" class="active">Presse</a>
-        <a href="contact.html">Contact</a>
-        <a href="index.html#soumettre" class="hv-nav-cta">Soumettre un manuscrit</a>
-      </nav>
-    </div>
-  </header>
+  <a class="ed-skip" href="#lecture">Aller au contenu</a>
+  <div class="ed-note">Prix Dianzenza 2026 · <a href="prix-litteraires.html">Jeancy Lembi, lauréat de la première édition</a></div>
+  <header class="ed-top"><div class="ed-bar">
+    <a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a>
+    <button class="ed-toggle" type="button" aria-expanded="false" aria-controls="ed-menu">Menu</button>
+    <nav id="ed-menu" aria-label="Navigation principale">
+      <a href="livres.html">Livres</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="bio.html">Le fondateur</a>
+      <a href="prix-litteraires.html">Prix littéraires</a>
+      <a href="papa-masambukidi.html">Masambukidi</a>
+      <a href="press.html">Presse</a>
+      <a href="contact.html">Contact</a>
+      <a class="ed-send" href="index.html#soumettre">Proposer un manuscrit</a>
+    </nav>
+  </div></header>
+  <div id="lecture" tabindex="-1"></div>
+  
+  
 
   <main>
     <div class="kp-band">
@@ -194,17 +195,17 @@
           <p class="kp-lead">C'est une figure singulière qui s'impose depuis Paris sur la scène littéraire africaine. Merveil Hakeem Dianzenza, écrivain et fondateur de la maison d'édition <strong>Hakvision Éditions</strong>, s'est taillé une place à part, surnommé « <strong>Le Roi de l'Afrofuturisme</strong> ».</p>
           <div class="kp-body">
             <p>Il signe une œuvre déjà dense : le roman-fleuve <strong>KATIØPA</strong> (finaliste du Prix Zamenga 2025), <strong>DIAKU</strong>, préfacé par le Dr Denis Mukwege, Prix Nobel de la Paix, <strong>Un Écrivain à Kinshasa</strong>, la biographie de <strong>Papa Masambukidi</strong> et son dernier roman, <strong>La Suture</strong>.</p>
-            <p>En 2026, il fonde le <strong>Prix Dianzenza</strong>, consacrant Jeancy Lembi pour sa première édition, et est invité à l'Assemblée Nationale française pour un colloque sur la paix entre la République Démocratique du Congo et le Rwanda.</p>
+            <p>En 2026, il fonde le <strong>Prix Dianzenza</strong>, consacrant Jeancy Lembi pour sa première édition, et est invité à l'Assemblée Nationale française pour un colloque sur la paix entre la République démocratique du Congo et le Rwanda.</p>
           </div>
         </div>
       </div>
 
       <div class="kp-engage-row">
         <div>
-          <h2 class="kp-subhead">Sur le terrain, en République Démocratique du Congo et au Togo</h2>
+          <h2 class="kp-subhead">Sur le terrain, en République démocratique du Congo et au Togo</h2>
           <div class="kp-body">
             <p>Mais c'est sur le terrain que Merveil Hakeem Dianzenza affirme peut-être le plus sa conviction. Superviseur de l'association humanitaire <strong>SEFA Togo</strong>, il multiplie les actions concrètes en Afrique de l'Ouest : distribution de fournitures scolaires, ateliers éducatifs, soutien aux communautés les plus vulnérables.</p>
-            <p>En octobre 2025, il mène une première mission à Kinshasa et Matadi, où il organise des ateliers littéraires et culturels auprès des jeunes congolais. Un an plus tard, du <strong>23 octobre au 16 novembre 2026</strong>, il repart sur le terrain pour soutenir deux orphelinats, à Kinshasa et au Togo : cahiers, fournitures scolaires, nourriture et vêtements offerts aux enfants pour leur rentrée des classes.</p>
+            <p>En octobre 2025, il mène une première mission à Kinshasa et Matadi, où il organise des ateliers littéraires et culturels auprès des jeunes Congolais. Un an plus tard, du <strong>23 octobre au 16 novembre 2026</strong>, il repart sur le terrain pour soutenir deux orphelinats, à Kinshasa et au Togo : cahiers, fournitures scolaires, nourriture et vêtements offerts aux enfants pour leur rentrée des classes.</p>
           </div>
           <p class="kp-pull">« Littérature et engagement humanitaire ne s'opposent pas : ils se complètent. »</p>
           <p class="kp-byline">Brice Mbiyavanga</p>
@@ -217,8 +218,8 @@
     </div>
 
     <div class="kp-footer-bar">
-      <span class="kp-footer-issue">Kinshasa, République Démocratique du Congo</span>
-      <span class="kp-footer-issue">17 Novembre 2026</span>
+      <span class="kp-footer-issue">Kinshasa, République démocratique du Congo</span>
+      <span class="kp-footer-issue">17 novembre 2026</span>
     </div>
 
     <p class="kp-republish-note">Portrait initialement publié par Kongolia Magazine, repris ici sur le site officiel d'Hakvision Éditions.</p>
@@ -235,29 +236,17 @@
     </section>
   </main>
 
-  <footer class="hv-footer">
-    <div class="hv-footer-inner">
-      <div class="hv-footer-brand">
-        <span class="hv-wordmark-main">Hakvision Éditions</span>
-        <span class="hv-wordmark-sub">Maison d'édition afrofuturiste · Paris</span>
-      </div>
-      <nav class="hv-footer-nav">
-        <a href="index.html">Accueil</a>
-        <a href="livres.html">Livres</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="bio.html">Biographie</a>
-        <a href="press.html">Presse</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <p class="hv-footer-copy">© 2026 Hakvision Éditions · Tous droits réservés</p>
+  <footer class="ed-foot">
+    <div class="ed-columns">
+      <div><a class="ed-brand" href="index.html">Hakvision Éditions<small>Maison d’édition · Paris</small></a><p>Des voix africaines, de Paris à Kinshasa. Romans, récits, biographies et essais.</p></div>
+      <div><b>Lire</b><a href="livres.html">Nos livres</a><a href="catalogue.html">Catalogue</a><a href="livres.html#a-venir">À paraître</a><a href="papa-masambukidi.html">Masambukidi</a></div>
+      <div><b>La maison</b><a href="bio.html">Le fondateur</a><a href="prix-litteraires.html">Prix littéraires</a><a href="index.html#engagement">Engagements</a><a href="okapiplay.html">OkapiPlay</a></div>
+      <div><b>Échanger</b><a href="index.html#soumettre">Proposer un manuscrit</a><a href="press.html">Espace presse</a><a href="contact.html">Contact</a><a href="mailto:arenalse22@gmail.com">Écrire à la maison</a></div>
     </div>
+    <div class="ed-base"><span>© 2026 Merveil Hakeem Dianzenza · Hakvision Éditions. Tous droits réservés.</span><a href="https://www.instagram.com/hakaymrv243_">Instagram</a><a href="https://whatsapp.com/channel/0029VbAcPGiKbYMMh7zlNR43">WhatsApp</a><a href="https://www.amazon.fr/Merveil-Hakeem-Dianzenza/e/B0FK2YHPP7">Amazon</a><a href="mentions-legales.html">Mentions légales</a></div>
   </footer>
 
-  <script>
-    var burger = document.getElementById('hvBurger');
-    var nav = document.getElementById('hvNav');
-    if(burger && nav) burger.addEventListener('click', function(){ nav.classList.toggle('open'); });
-  </script>
+  
   <div class="hv-share-fab" id="hvShareFab">
     <div class="hv-share-menu" id="hvShareMenu">
       <a class="hv-share-item hv-share-wa" id="hvShareWa" href="#" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
@@ -270,35 +259,33 @@
       <i class="fa-solid fa-share-nodes"></i> Partager
     </button>
   </div>
-  <script>
-  !function(){
-    var url=location.href,title=document.title;
-    var fab=document.getElementById('hvShareFab');
-    var btn=document.getElementById('hvShareBtn');
-    var menu=document.getElementById('hvShareMenu');
-    if(!btn)return;
-    var enc=encodeURIComponent;
-    document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
-    document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
-    document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
-    document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
-    var cp=document.getElementById('hvShareCopy');
-    cp.addEventListener('click',function(){
-      navigator.clipboard.writeText(url).then(function(){
-        cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
-        setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
-      }).catch(function(){});
-    });
-    btn.addEventListener('click',function(e){
-      e.stopPropagation();
-      if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
-      else{menu.classList.toggle('open');}
-    });
-    document.addEventListener('click',function(e){
-      if(fab&&!fab.contains(e.target))menu.classList.remove('open');
-    });
-  }();
-  </script>
+  <script>!function(){
+var url=location.href,title=document.title;
+var fab=document.getElementById('hvShareFab');
+var btn=document.getElementById('hvShareBtn');
+var menu=document.getElementById('hvShareMenu');
+if(!btn)return;
+var enc=encodeURIComponent;
+document.getElementById('hvShareWa').href='https://wa.me/?text='+enc(title+' : '+url);
+document.getElementById('hvShareFb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
+document.getElementById('hvShareTw').href='https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url);
+document.getElementById('hvShareLi').href='https://www.linkedin.com/sharing/share-offsite/?url='+enc(url);
+var cp=document.getElementById('hvShareCopy');
+cp.addEventListener('click',function(){
+navigator.clipboard.writeText(url).then(function(){
+cp.innerHTML='<i class="fa-solid fa-check"></i> Copié !';
+setTimeout(function(){cp.innerHTML='<i class="fa-solid fa-link"></i> Copier le lien';},2000);
+}).catch(function(){});
+});
+btn.addEventListener('click',function(e){
+e.stopPropagation();
+if(navigator.share){navigator.share({title:title,url:url}).catch(function(){});}
+else{menu.classList.toggle('open');}
+});
+document.addEventListener('click',function(e){
+if(fab&&!fab.contains(e.target))menu.classList.remove('open');
+});
+}();</script>
   <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>
