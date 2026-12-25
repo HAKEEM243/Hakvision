@@ -32,7 +32,7 @@ export class Bibliotheque {
       const o = this.places[j]; if (!o) continue; let a = this.rot + j * TAU / n; a = Math.atan2(Math.sin(a), Math.cos(a));
       const f = pas(TAU / n * 1.05, 0, Math.abs(a)), prof = (Math.cos(a) + 1) / 2;
       o.p.position.set(Math.sin(a) * this.R * mel(1.12, 1, f), 0, Math.cos(a) * this.R + f * .55 - this.R);
-      o.p.rotation.y = a * mel(.92, .55, f) + f * (.16 * Math.sin(t * .55) - .2) - (1 - f) * .12 * Math.sign(a);
+      o.p.rotation.y = .92 * Math.sin(a) * (1 - f * .5) + f * (.16 * Math.sin(t * .55) - .2); // toujours la couverture vers nous
       const e = this.ech * mel(.86, 1.12, f); o.p.scale.setScalar(e); const h = o.b.userData.h; o.b.position.y = h / 2;
       const k = this.k * mel(.1, 1, Math.pow(prof, 1.25)); if (o.k !== k) { o.k = k; o.b.userData.lueur(k); o.b.userData.reflet.material.color.setScalar(k); o.b.userData.reflet.material.opacity = .42 * this.k; }
     }

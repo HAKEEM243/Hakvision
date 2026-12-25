@@ -12,13 +12,13 @@ async function monter() {
   const po = creerPoussiere(260, [12, 8, 14]), pu = po.material.uniforms; pu.c1.value.set('#ffb35a'); pu.c2.value.set('#ffe6bd'); pu.force.value = .5; scene.add(po);
   rail.append(canvas); scn.classList.add('en-3d');
   function taille() { const w = rail.clientWidth, h = rail.clientHeight; if (!w) return; const p = w / h < 1.15; rendu.setSize(w, h, false); cam.aspect = w / h; cam.position.set(0, .25, p ? 7.4 : 6.6); cam.updateProjectionMatrix(); pu.px.value = h * rendu.getPixelRatio() * 1.6; bib.regler(p ? 2.7 : 4.3, p ? .74 : .92); bib.g.position.set(0, p ? -1.12 : -1.25, .2); bib.g.rotation.x = .07; }
-  new ResizeObserver(taille).observe(rail); taille();
+  new ResizeObserver(() => { taille(); rendu.render(scene, cam); }).observe(rail); taille();
   scn.querySelector('.ed-prev').onclick = () => bib.tourner(-1); scn.querySelector('.ed-next').onclick = () => bib.tourner(1);
   scn.onkeydown = e => { if (e.key === 'ArrowLeft') bib.tourner(-1); if (e.key === 'ArrowRight') bib.tourner(1); };
   const ray = new T.Raycaster(); glisser(rail, {bouge: dx => bib.tirer(dx), fin: dx => bib.lacher(dx), tape: e => { const r = canvas.getBoundingClientRect(); ray.setFromCamera(new T.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), cam); const i = bib.touche(ray); if (i >= 0) i === bib.courant() ? location.assign(adr(LIVRES[i])) : bib.aller(i); }});
   let vu = true, t = 0, avant = 0; const regule = regulateur(rendu, taille); new IntersectionObserver(e => { vu = e[0].isIntersecting; }).observe(rail); bib.rot = matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 2.6;
   const image_ = dt => { t += dt; bib.maj(dt, t); pu.t.value = t; pu.monte.value = t * .18; pu.cam.value.copy(cam.position); scene.environmentRotation.y = Math.sin(t * .25); rendu.render(scene, cam); };
   window.__salle = {voir(i) { H.dataset.fige = 1; bib.aller(i); for (let k = 0; k < 40; k++) { t += .05; bib.maj(.05, t); } image_(.0001); }};
-  (function boucle(ms) { requestAnimationFrame(boucle); if (H.dataset.fige) return; const dt = Math.min(.1, (ms - avant) / 1000 || .016); avant = ms; if (!vu || document.hidden) return; image_(dt); regule(dt); })(performance.now());
+  (function boucle(ms) { requestAnimationFrame(boucle); if (H.dataset.fige) return; const dt = Math.min(.1, (ms - avant) / 1000 || .016); avant = ms; if (!vu || document.hidden) return; regule(dt); image_(dt); })(performance.now());
 }
 if (rail && webglPossible()) monter().catch(e => { console.warn(e); scn.classList.remove('en-3d'); });

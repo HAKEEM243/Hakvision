@@ -149,10 +149,12 @@
     }
   </style>
   <link rel="stylesheet" href="edition.css?v=11">
-  <link rel="stylesheet" href="cinema.css?v=1">
+  <link rel="stylesheet" href="cinema.css?v=2">
   <script defer src="edition.min.js?v=11"></script>
+  <script>try{if(document.createElement("canvas").getContext("webgl2")&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("decor-on")}catch(e){}</script>
+  <script type="module" src="hak3d/page.js?v=2"></script>
 </head>
-<body class="kp-page">
+<body data-monde="photos:ecole1,sefa1,ecole2,sefa3,salon,sefa4" class="kp-page">
   <a class="ed-skip" href="#lecture">Aller au contenu</a>
   <div class="ed-note">Prix Dianzenza 2026 · <a href="/prix-litteraires">Jeancy Lembi, lauréat de la première édition</a></div>
   <header class="ed-top"><div class="ed-bar">
@@ -174,6 +176,7 @@
   
 
   <main>
+    <div class="ouverture" data-ouverture aria-hidden="true"><span>Portrait</span></div>
     <div class="kp-band">
       <div class="kp-band-diag-yellow"></div>
       <div class="kp-band-diag-red"></div>

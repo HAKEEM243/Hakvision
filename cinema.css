@@ -64,7 +64,8 @@ html:not(.film-on) :is(.bib-pied,[data-lecture]){display:none}
 @media(max-width:700px){.sc:not(.sc-ouverture,.sc-biblio){grid-template-columns:1fr}.sc-couv{width:210px}}
 
 /* avec 3D */
-.film-on #film{height:845vh;height:845lvh}
+.film-on #film{height:100vh;height:100lvh}
+.film-pret #film{height:785vh;height:785lvh}
 .film-on .film-ecran{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .film-on #film canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.6s ease}
 .film-pret #film canvas{opacity:1}
@@ -311,3 +312,94 @@ blockquote,blockquote p,.quote-block{font-family:var(--texte)}
 .book-card-full>img{border-radius:1px 3px 3px 1px;box-shadow:18px 22px 40px -14px #000}
 
 @media(prefers-reduced-motion:reduce){.film-aide{animation:none!important}}
+.film-pret .film-aide .att,.film-on:not(.film-pret) .film-aide .pr{display:none}
+.film-on:not(.film-pret) .sc-ouverture .film-aide:not(#x){opacity:1}
+
+/* ================= TOUTES LES PAGES : la scène 3D derrière le texte ================= */
+.ouverture{display:none}
+.decor-on{background:#070403}
+.decor-on body{background:transparent!important}
+canvas.decor{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.decor-pret canvas.decor{opacity:1}
+.decor-on :is(.page-section,.page-section.alt,.bio-section,.content-area,.sefa-section,.ed-library,.page-hero,.page-hero.slim,.hero,main,.grid,.kp-page){background:none!important;border-color:transparent!important}
+.decor-on .ed-top{position:sticky;background:linear-gradient(#080403e6,#080403b3);border-color:#dbb87b26}
+.decor-on .ed-foot{background:#070403d9}
+.decor-on :is(.book-card-full,.glow-card,.form-card,.stat-strip,.infobox,.award-card,.section-block,.timeline-item,.theme-card,.press-card,.legal-section,.confirmation-container,.panel,.card,.contact-form){background:#140b08c7!important;border-color:#f6d79e1f!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.decor-on .page-section p,.decor-on .bio-section p{text-shadow:0 0 14px #070403}
+
+/* ouverture : la scène en grand, le texte par-dessus */
+.decor-on .page-hero{position:relative;display:flex;align-items:center;min-height:calc(100svh - 118px);padding:40px var(--gutter) 60px;touch-action:pan-y;overflow:visible}
+.decor-on .page-hero .hero-grid{display:block;width:100%;max-width:1240px;margin-inline:auto;position:relative;z-index:1}
+.decor-on .page-hero .hero-grid>div:first-child{max-width:min(47vw,620px)}
+.decor-on .page-hero .hero-visual-card{display:none}
+.decor-on .page-hero .halo{display:none}
+.decor-on .page-hero::before{content:"";position:absolute;inset:0 40% 0 0;background:linear-gradient(90deg,#070403c7,#07040380 55%,transparent);pointer-events:none}
+.decor-on .page-hero h1{text-shadow:0 2px 34px #000b}
+.decor-on .page-hero :is(.lead,.page-subtitle){color:#f1e5d2!important;text-shadow:0 0 16px #000c}
+.page-hero h1{font-family:var(--display)!important;font-weight:400!important;font-style:normal!important}
+.bio-badge,.hero-badge{border:0!important;background:none!important;padding:0!important;font:400 1rem/1.5 var(--texte)!important;letter-spacing:0!important;text-transform:none!important;color:var(--gold)!important}
+.breadcrumb{display:none!important}
+/* page de Sa Majesté : la fiche passe sous la scène */
+.decor-on .page-hero-inner{display:block!important;width:100%;max-width:1240px!important;margin-inline:auto;position:relative;z-index:1}
+.decor-on .page-hero-inner>div:first-child{max-width:min(47vw,600px);min-height:calc(100svh - 230px);display:flex;flex-direction:column;justify-content:center}
+.decor-on .page-hero-inner .infobox{max-width:none!important;display:grid;grid-template-columns:minmax(0,340px) 1fr;margin-top:40px}
+.decor-on .page-hero-inner .infobox-photo{height:100%!important;max-height:560px;object-fit:cover;object-position:top}
+/* pages simples et bibliothèque */
+.mentions h1,.decor-on .page-hero>h1{max-width:12ch}
+.decor-on .page-hero:has(>h1){flex-direction:column;align-items:flex-start;justify-content:center}
+.decor-on .page-hero:has(>h1)>*{position:relative;z-index:1;text-align:left;max-width:min(46vw,34ch);margin-inline:0}
+.decor-on .page-hero.page-hero--slim{text-align:left}
+.decor-on .page-hero.page-hero--slim>*{max-width:min(46vw,560px);margin-inline:0;position:relative;z-index:1}
+.decor-on .ed-library{background:radial-gradient(60% 46% at 50% 54%,#3d1d0f8c,transparent 74%)!important}
+/* pages de papier : la feuille glisse sur la scène */
+.decor-on .ouverture{display:flex;align-items:flex-end;justify-content:center;height:62svh;padding-bottom:26px;touch-action:pan-y}
+.decor-on .ouverture span{font:400 1.12rem/1.4 var(--display);color:#f7e2b8;text-shadow:0 0 14px #000}
+.decor-on .press-release{border-radius:3px;box-shadow:0 -10px 90px #000c,0 40px 90px #000c!important;margin-bottom:80px!important}
+.kp-page main{background:none!important}
+.decor-on .kp-page :is(.kp-band,.kp-article,.kp-footer-bar,.kp-republish-note){width:min(94%,1100px);max-width:1100px;margin-inline:auto}
+.decor-on .kp-page .kp-article{background:#fbf8f1;color:#1a1a1a;padding-inline:clamp(20px,5vw,64px);padding-bottom:40px}
+.decor-on .kp-page .kp-republish-note{color:var(--body)}
+.a-venir{display:grid;place-items:center;aspect-ratio:2/3;border-radius:2px;background:linear-gradient(150deg,#241510,#100906);color:#c79b55;font:400 1.1rem/1.4 var(--display)}
+
+@media(max-aspect-ratio:82/100){
+ .decor-on .page-hero{display:block;min-height:100svh;padding:57svh 22px 40px}
+ .decor-on .page-hero::before{inset:0;background:linear-gradient(transparent 38svh,#070403b3 59svh,#070403d9 72svh,#070403b3 calc(100% - 60px),transparent)}
+ .decor-on .page-hero .hero-grid>div:first-child,.decor-on .page-hero-inner>div:first-child,.decor-on .page-hero:has(>h1)>*,.decor-on .page-hero.page-hero--slim>*{max-width:none;min-height:0}
+ .decor-on .page-hero h1{font-size:clamp(2.4rem,11vw,4rem);margin:6px 0 14px}
+ .decor-on .page-hero-inner .infobox{display:block;margin-top:46px}
+ .decor-on .page-hero-inner .infobox-photo{max-height:420px}
+ .decor-on .page-hero:has(>h1){text-align:left}
+ .decor-on .ouverture{height:64svh}
+}
+@media(max-width:760px){
+ .page-hero:not(.slim){background:none}
+ /* cartes d'actualité trop étroites sur téléphone */
+ .press-event,.event-card,.news-card,.event-grid,.press-feature{grid-template-columns:1fr!important}
+}
+
+/* apparition en relief pendant la lecture */
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  @keyframes surgir{from{opacity:0;transform:perspective(1200px) translateY(80px) rotateX(-14deg) scale(.96)}to{opacity:1;transform:none}}
+  :is(.decor-on main,.decor-on .content-area,.accueil) :is(.book-card-full,.glow-card,.stat-strip,.section-heading,.book-item,.portrait-photo,.portrait-text,.prix-text,.prix-photo-col,.sefa-home-photo,.submit-text,.submit-form-wrap,.form-card,.bio-section>*,.theme-card,.infobox){animation:surgir both linear;animation-timeline:view();animation-range:cover 0px cover 230px}
+ }
+}
+@media(max-aspect-ratio:82/100){
+ .decor-on .ed-note{display:none}
+ .decor-on .ed-top{position:fixed;left:0;right:0;top:0;background:linear-gradient(#080403e6,#08040399 60%,#08040300);border-color:transparent}
+ .decor-on .hv-share-btn,.accueil .hv-share-btn{font-size:0!important;width:48px;height:48px;padding:0!important;justify-content:center;gap:0!important;border-radius:50%!important}
+ .hv-share-btn i{font-size:1.05rem!important}
+}
+@media(max-width:760px){
+ #laurecat .site-grid>div,#laurecat [style*="grid-template-columns"],.prix-litteraires [style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important;max-width:100%}
+ #laurecat [style*="display:flex"]{flex-wrap:wrap}
+ .book-card-full{max-width:100%;min-width:0}
+}
+@media(max-width:760px){.press-card[style],.press-card [style*="grid"],.press-card{grid-template-columns:minmax(0,1fr)!important}.press-card>img,.press-card>div>img{width:100%!important;height:auto!important;max-height:340px;object-fit:cover}}
+.decor-on.decor-lecture .ed-top,.decor-on :is(.kp-page,.ed-release) .ed-top{background:#0b0706f2;border-color:#dbb87b26}
+.decor-on body{overflow-x:clip}
+.section-eyebrow::before,.bio-section .section-label::before,.bio-section>:first-child::before{display:none!important}
+.section-eyebrow{font:400 1rem/1.5 var(--texte)!important;letter-spacing:0!important;text-transform:none!important}
+.bio-section p{font-family:var(--texte);font-size:1.05rem;line-height:1.7}
+.glow-card p,.press-card p,.media-caption{font-family:var(--texte)!important;color:var(--body)}
+@media(max-aspect-ratio:82/100){.decor-on .ed-wave main{padding-top:52svh!important}.decor-on .ed-confirm .confirmation-container{margin-top:54svh}}

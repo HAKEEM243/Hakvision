@@ -1030,10 +1030,10 @@
   </style>
   <link rel="stylesheet" href="site-polish.css">
   <link rel="stylesheet" href="edition.css?v=11">
-  <link rel="stylesheet" href="cinema.css?v=1">
+  <link rel="stylesheet" href="cinema.css?v=2">
   <link rel="preload" href="polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{if(document.createElement("canvas").getContext("webgl2")&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("film-on")}catch(e){}</script>
-  <script type="module" src="hak3d/film.js?v=1"></script>
+  <script type="module" src="hak3d/film.js?v=2"></script>
   <script defer src="edition.min.js?v=11"></script>
 </head>
 <body class="accueil">
@@ -1074,7 +1074,7 @@
           <h1 class="film-titre">Hakvision <span>Éditions</span></h1>
           <p class="film-devise">De Kinshasa aux futurs africains.</p>
           <p class="sc-act"><button class="fb plein" type="button" data-lecture aria-pressed="false"><i class="fa-solid fa-play" aria-hidden="true"></i><i class="fa-solid fa-pause" aria-hidden="true"></i> Lancer le film</button><a class="fb" href="#catalogue">Voir les livres</a></p>
-          <p class="film-aide">Faites défiler pour ouvrir le livre</p>
+          <p class="film-aide"><span class="att">Le livre arrive</span><span class="pr">Faites défiler pour ouvrir le livre</span></p>
           <p class="film-calme"><button class="fb" type="button" id="film-forcer">Voir la version 3D animée</button></p>
         </header>
         <blockquote class="film-citation">Nous ne sommes pas les descendants d’esclaves. Nous sommes les héritiers de royaumes oubliés. Et il est temps que le monde s’en souvienne. <cite>Merveil Hakeem Dianzenza</cite></blockquote>
@@ -1607,7 +1607,7 @@
 
   <!-- ══════════════ FOOTER ══════════════ -->
   </main>
-  <script>(()=>{const f=document.getElementById("film"),t=document.querySelector(".ed-top"),b=document.body;const m=()=>{b.classList.toggle("hors-film",f.getBoundingClientRect().bottom<t.offsetHeight+4);document.documentElement.style.setProperty("--entete",t.offsetHeight+"px")};addEventListener("scroll",m,{passive:true});addEventListener("resize",m);m()})()</script>
+  <script>(()=>{const f=document.getElementById("film"),t=document.querySelector(".ed-top"),b=document.body;const m=()=>{b.classList.toggle("hors-film",f.getBoundingClientRect().bottom<innerHeight*.97);document.documentElement.style.setProperty("--entete",t.offsetHeight+"px")};addEventListener("scroll",m,{passive:true});addEventListener("resize",m);m()})()</script>
   <footer class="ed-foot">
     <div class="ed-columns">
       <div><a class="ed-brand" href="/">Hakvision Éditions<small>Maison d’édition · Paris</small></a><p>Des voix africaines, de Paris à Kinshasa. Romans, récits, biographies et essais.</p></div>

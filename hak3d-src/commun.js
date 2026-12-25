@@ -3,7 +3,7 @@ import * as T from 'three';
 export {T};
 export const DOSSIER = new URL('.', import.meta.url).pathname.replace(/[^/]*$/, '');
 export const TEX = DOSSIER + 'tex/';
-export const V = '1';
+export const V = '2';
 
 export const LIVRES = [
   {id:'la-suture', t:'La Suture', g:'Roman', img:'c_la-suture', dos:'dos-la-suture', fond:'#0a0504', encre:'#f3e6cf', ep:.15, url:'/la-suture', achat:'https://www.amazon.fr/Suture-M-Merveil-Hakeem-Dianzenza/dp/B0HH8VR7R7'},
@@ -39,9 +39,9 @@ export function creerRendu(canvas, alpha = false) {
 export function regulateur(r, taille) {
   let n = 0, somme = 0, palier = 0; const max = Math.min(window.devicePixelRatio || 1, 2);
   return dt => {
-    if (dt > .2) return; somme += dt; if (++n < 45) return;
+    if (dt > .4) return; somme += dt; if (++n < 50) return;
     const m = somme / n; n = somme = 0;
-    if (m > .027 && palier < 3) { palier++; r.setPixelRatio(Math.max(.8, max * [1, .75, .58, .45][palier])); taille(); }
+    if (m > .03 && palier < 2) { palier++; r.setPixelRatio(Math.max(1, max * [1, .78, .62][palier])); taille(); }
   };
 }
 /** Studio : bandes lumineuses qui glissent sur l'or et le vernis des couvertures. */
