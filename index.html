@@ -1029,10 +1029,14 @@
 
   </style>
   <link rel="stylesheet" href="site-polish.css">
-  <link rel="stylesheet" href="edition.css?v=10">
-  <script defer src="edition.min.js?v=10"></script>
+  <link rel="stylesheet" href="edition.css?v=11">
+  <link rel="stylesheet" href="cinema.css?v=1">
+  <link rel="preload" href="polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(document.createElement("canvas").getContext("webgl2")&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("film-on")}catch(e){}</script>
+  <script type="module" src="hak3d/film.js?v=1"></script>
+  <script defer src="edition.min.js?v=11"></script>
 </head>
-<body>
+<body class="accueil">
   <a class="ed-skip" href="#lecture">Aller au contenu</a>
   <div class="ed-note">Prix Dianzenza 2026 · <a href="/prix-litteraires">Jeancy Lembi, lauréat de la première édition</a></div>
   <header class="ed-top"><div class="ed-bar">
@@ -1062,90 +1066,77 @@
 
   <!-- ══════════════ HÉRO ══════════════ -->
   <main>
-  <section class="hero" id="hero">
-    <div class="hero-layout">
-      <div class="hero-copy">
-        <p class="hero-top reveal">
-          <span class="hero-top-rule"></span>
-          Littératures africaines · Paris
-        </p>
-        <h1 class="hero-word reveal reveal-d1">Hakvision<br><em>Éditions</em></h1>
-        <p class="hero-signature reveal reveal-d2">De Kinshasa aux futurs africains.</p>
-        <p class="hero-desc reveal reveal-d2">Romans, récits et essais d’Afrique et de sa diaspora. Découvrez les neuf livres de la maison fondée à Paris par <em>Merveil Hakeem Dianzenza</em>.</p>
-        <div class="hero-ctas reveal reveal-d3">
-          <a class="btn-primary" href="/livres">
-            <i class="fa-solid fa-book-open" style="font-size:.8rem;" aria-hidden="true"></i> Explorer la bibliothèque 3D
-          </a>
-          <a class="btn-ghost" href="#soumettre">Proposer un manuscrit</a>
+  <section id="film" aria-label="Hakvision Éditions, la maison en images">
+    <div class="film-ecran">
+      <canvas aria-hidden="true"></canvas>
+      <div class="film-textes">
+        <header class="sc sc-ouverture">
+          <h1 class="film-titre">Hakvision <span>Éditions</span></h1>
+          <p class="film-devise">De Kinshasa aux futurs africains.</p>
+          <p class="sc-act"><button class="fb plein" type="button" data-lecture aria-pressed="false"><i class="fa-solid fa-play" aria-hidden="true"></i><i class="fa-solid fa-pause" aria-hidden="true"></i> Lancer le film</button><a class="fb" href="#catalogue">Voir les livres</a></p>
+          <p class="film-aide">Faites défiler pour ouvrir le livre</p>
+          <p class="film-calme"><button class="fb" type="button" id="film-forcer">Voir la version 3D animée</button></p>
+        </header>
+        <blockquote class="film-citation">Nous ne sommes pas les descendants d’esclaves. Nous sommes les héritiers de royaumes oubliés. Et il est temps que le monde s’en souvienne. <cite>Merveil Hakeem Dianzenza</cite></blockquote>
+        <article class="sc sc-suture">
+          <img class="sc-couv" src="la_suture_cover.jpg?v=2" alt="Couverture de La Suture, roman de Merveil Hakeem Dianzenza" loading="lazy">
+          <div class="sc-txt">
+            <p class="sc-genre">Roman, nouveauté</p>
+            <h2 class="sc-titre">La Suture</h2>
+            <p class="sc-desc">Un roman sur la violence faite aux femmes en temps de conflit et sur ce qui, malgré tout, refuse de céder.</p>
+            <p class="sc-act"><a class="fb plein" href="/la-suture">Entrer dans le livre</a><a class="fb" href="https://www.amazon.fr/Suture-M-Merveil-Hakeem-Dianzenza/dp/B0HH8VR7R7" target="_blank" rel="noopener">Amazon</a></p>
+          </div>
+        </article>
+        <article class="sc sc-katiopa">
+          <img class="sc-couv" src="katiopa_cover_hq.jpg" alt="Couverture de KATIØPA : La Prophétie Noire" loading="lazy">
+          <div class="sc-txt">
+            <p class="sc-genre">Roman afrofuturiste, 634 pages</p>
+            <h2 class="sc-titre">KATIØPA</h2>
+            <p class="sc-desc">L’odyssée de Kwatulendu dans une Afrique en guerre contre l’oubli.</p>
+            <p class="sc-act"><a class="fb plein" href="/katiopa">Entrer dans le livre</a><a class="fb" href="https://payhip.com/b/MuQHP" target="_blank" rel="noopener">Acheter, 10,49 €</a></p>
+          </div>
+        </article>
+        <article class="sc sc-heros">
+          <img class="sc-couv" src="premiers_heros_cover.jpg" alt="Couverture de Mes Premiers Héros et Légendes d’Afrique, Tome 1" loading="lazy">
+          <div class="sc-txt">
+            <p class="sc-genre">Album jeunesse, dès 6 ans</p>
+            <h2 class="sc-titre">Mes Premiers Héros <span>et Légendes d’Afrique, Tome 1</span></h2>
+            <p class="sc-desc">Les héros du continent racontés aux enfants, avec des exercices pour apprendre à lire et à écrire.</p>
+            <p class="sc-act"><a class="fb plein" href="/livres#premiers-heros">Entrer dans le livre</a><a class="fb" href="https://www.amazon.fr/s?k=Hakeem+Merveil+Dianzenza" target="_blank" rel="noopener">Amazon</a></p>
+          </div>
+        </article>
+        <article class="sc sc-kinshasa">
+          <img class="sc-couv" src="un_ecrivain_kinshasa_cover_2.jpg" alt="Couverture d’Un Écrivain à Kinshasa" loading="lazy">
+          <div class="sc-txt">
+            <p class="sc-genre">Récit autobiographique</p>
+            <h2 class="sc-titre">Un Écrivain à Kinshasa</h2>
+            <p class="sc-desc">Entre exil parisien et racines congolaises. Que reste-t-il du pays que l’on a quitté ?</p>
+            <p class="sc-act"><a class="fb plein" href="/un-ecrivain-kinshasa">Entrer dans le livre</a><a class="fb" href="https://www.amazon.fr/ÉCRIVAIN-KINSHASA-Chroniques-Retour-Sources/dp/B0G395KMWX" target="_blank" rel="noopener">Amazon</a></p>
+          </div>
+        </article>
+        <div class="sc sc-biblio" role="region" aria-label="Tous les livres de la maison">
+          <h2 class="bib-tete">La bibliothèque</h2>
+          <div class="bib-pied">
+            <button type="button" class="bib-av" aria-label="Livre précédent"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <div class="bib-nom" aria-live="polite"><p class="sc-genre bib-genre">Roman</p><p class="bib-titre">La Suture</p><p class="bib-num">1 sur 10</p></div>
+            <button type="button" class="bib-ap" aria-label="Livre suivant"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <p class="sc-act"><a class="fb plein bib-voir" href="/la-suture">Entrer dans le livre</a><a class="fb bib-achat" href="https://www.amazon.fr/Suture-M-Merveil-Hakeem-Dianzenza/dp/B0HH8VR7R7" target="_blank" rel="noopener">Acheter</a></p>
+          </div>
+          <p class="bib-secours"><a class="fb plein" href="/livres">Voir tous les livres</a></p>
         </div>
       </div>
-
-      <div id="front-list" class="ed-stage" role="region" aria-label="Les livres de la maison" aria-roledescription="carrousel" hidden>
-        <div class="ed-rail"></div>
-        <div class="ed-controls">
-          <button type="button" class="ed-prev" aria-label="Livre précédent">←</button>
-          <div aria-live="polite" aria-atomic="true"><span class="ed-label"></span><a href="/livres#katiopa">KATIØPA</a></div>
-          <button type="button" class="ed-next" aria-label="Livre suivant">→</button>
-        </div>
-      </div>
-      <aside class="hero-feature reveal reveal-d2" aria-label="À la une : La Suture">
-        <a class="feature-cover" href="/la-suture" aria-label="Découvrir La Suture">
-          <img src="la_suture_cover.jpg" alt="Couverture du roman La Suture" fetchpriority="high">
-        </a>
-        <div class="feature-copy">
-          <p class="feature-eyebrow">À la une · Roman</p>
-          <h2 class="feature-title">La Suture</h2>
-          <p class="feature-author">Merveil Hakeem Dianzenza</p>
-          <p class="feature-description">Un roman sur la violence faite aux femmes en temps de conflit et sur ce qui, malgré tout, refuse de céder.</p>
-          <a class="feature-link" href="/la-suture">Découvrir le livre <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-        <div class="feature-shelf" aria-label="Autres œuvres">
-          <a href="/katiopa" aria-label="KATIØPA : La Prophétie Noire"><img src="katiopa_cover_hq.jpg" alt="" loading="lazy"></a>
-          <a href="/un-ecrivain-kinshasa" aria-label="Un Écrivain à Kinshasa"><img src="un_ecrivain_kinshasa_cover_2.jpg" alt="" loading="lazy"></a>
-          <a href="/papa-masambukidi" aria-label="Papa Masambukidi"><img src="papa_masambukidi_cover.jpg" alt="" loading="lazy"></a>
-          <span>Parcourir les œuvres Hakvision</span>
-        </div>
-      </aside>
+      <button class="film-pause" type="button" data-lecture aria-pressed="false" aria-label="Lire ou mettre le film en pause"><i class="fa-solid fa-play" aria-hidden="true"></i><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+      <a class="film-passer" href="#catalogue">Passer</a>
     </div>
   </section>
 
-  <!-- Diviseur cinématique -->
-  <hr class="cine-divider">
-
-  <!-- ══════════════ COLOPHON ══════════════ -->
-  <div class="colophon">
-    <div class="colophon-inner">
-      <div class="colophon-item reveal">
-        <div class="colophon-val">Paris</div>
-        <div class="colophon-key">Siège éditorial</div>
-      </div>
-        <div class="colophon-item reveal reveal-d1">
-        <div class="colophon-val">Romans &amp; récits</div>
-        <div class="colophon-key">Littérature contemporaine</div>
-      </div>
-      <div class="colophon-item reveal reveal-d2">
-        <div class="colophon-val">Dianzenza</div>
-        <div class="colophon-key">Prix littéraire</div>
-      </div>
-      <div class="colophon-item reveal reveal-d3">
-        <div class="colophon-val">Congo</div>
-        <div class="colophon-key">Ancrage culturel</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════ CITATION CINÉMATIQUE ══════════════ -->
-  <div class="cine-quote">
-    <div class="cine-quote-inner reveal">
-      <span class="cine-quote-line"></span>
-      <p class="cine-quote-text">
-        « Nous ne sommes pas les descendants d'esclaves.<br>
-        Nous sommes les héritiers de <strong>royaumes oubliés</strong>.<br>
-        Et il est temps que le monde s'en souvienne. »
-      </p>
-      <p class="cine-quote-author">Merveil Hakeem Dianzenza · Le Roi de l'Afrofuturisme</p>
-    </div>
-  </div>
+  <!-- ══════════════ GÉNÉRIQUE ══════════════ -->
+  <dl class="generique">
+    <div><dt>Siège éditorial</dt><dd>Paris</dd></div>
+    <div><dt>Littérature contemporaine</dt><dd>Romans et récits</dd></div>
+    <div><dt>Prix littéraire</dt><dd>Dianzenza</dd></div>
+    <div><dt>Ancrage culturel</dt><dd>Congo</dd></div>
+  </dl>
 
   <!-- ══════════════ CATALOGUE ══════════════ -->
   <section class="section" id="catalogue">
@@ -1184,7 +1175,7 @@
 
         <article class="book-item reveal">
           <div class="book-cover">
-            <img src="la_suture_cover.jpg" alt="La Suture par Merveil Hakeem Dianzenza" loading="lazy">
+            <img src="la_suture_cover.jpg?v=2" alt="La Suture par Merveil Hakeem Dianzenza" loading="lazy">
           </div>
           <p class="book-genre">Roman · Nouveauté</p>
           <h3 class="book-title">La Suture</h3>
@@ -1250,6 +1241,20 @@
           </div>
         </article>
 
+        <article class="book-item reveal">
+          <div class="book-cover">
+            <img src="oeil_cover_front.jpg" alt="L'Œil, Kulala Ntumba Pasco" loading="lazy">
+          </div>
+          <p class="book-genre">Essai</p>
+          <h3 class="book-title">L'Œil</h3>
+          <p class="book-desc">Un regard singulier sur l'identité africaine, présenté au Salon du Livre Africain à Paris en 2026.</p>
+          <div class="book-actions">
+            <a class="book-buy" href="/oeil-kulala">
+              <i class="fa-solid fa-eye" style="font-size:.76rem;"></i> Découvrir
+            </a>
+          </div>
+        </article>
+
         <article class="book-item reveal reveal-d3">
           <div class="book-cover">
             <img src="oeil_tome2_cover.jpg" alt="L'ŒIL Tome 2 : Ainsi je vois le monde, Kulala Pasco Ntumba" loading="lazy">
@@ -1297,6 +1302,20 @@
             </a>
             <a class="book-more" href="/comprendre-theorie-musique">
               Détails <i class="fa-solid fa-arrow-right" style="font-size:.68rem;"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="book-item reveal">
+          <div class="book-cover">
+            <img src="diaku_cover.jpg?v=2" alt="DIAKU : L'Antidote Vivant, par Merveil Hakeem Dianzenza" loading="lazy">
+          </div>
+          <p class="book-genre">Thriller · Bientôt disponible</p>
+          <h3 class="book-title">DIAKU : L'Antidote Vivant</h3>
+          <p class="book-desc">Un virus efface la mémoire de l'humanité. Kanza Mujinga, un enfant de Goma, porte peut-être dans son sang la clé de la survie.</p>
+          <div class="book-actions">
+            <a class="book-buy" href="/diaku">
+              <i class="fa-solid fa-book-open" style="font-size:.76rem;"></i> Découvrir
             </a>
           </div>
         </article>
@@ -1588,6 +1607,7 @@
 
   <!-- ══════════════ FOOTER ══════════════ -->
   </main>
+  <script>(()=>{const f=document.getElementById("film"),t=document.querySelector(".ed-top"),b=document.body;const m=()=>{b.classList.toggle("hors-film",f.getBoundingClientRect().bottom<t.offsetHeight+4);document.documentElement.style.setProperty("--entete",t.offsetHeight+"px")};addEventListener("scroll",m,{passive:true});addEventListener("resize",m);m()})()</script>
   <footer class="ed-foot">
     <div class="ed-columns">
       <div><a class="ed-brand" href="/">Hakvision Éditions<small>Maison d’édition · Paris</small></a><p>Des voix africaines, de Paris à Kinshasa. Romans, récits, biographies et essais.</p></div>

@@ -12,13 +12,13 @@
   <meta property="og:url" content="https://maisoneditionhakvision.arenalse22.workers.dev/la-suture.html">
   <meta property="og:title" content="La Suture · Merveil Hakeem Dianzenza | Roman | Hakvision Éditions">
   <meta property="og:description" content="Elle a traversé quatre pays, l'excision, le viol et la guerre. À la fin, son corps n'était plus qu'une suture. Un roman nécessaire, disponible sur Amazon.">
-  <meta property="og:image" content="https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg">
+  <meta property="og:image" content="https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg?v=2">
   <meta property="og:site_name" content="Hakvision Éditions">
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="La Suture · Merveil Hakeem Dianzenza">
   <meta name="twitter:description" content="Elle a traversé quatre pays, l'excision, le viol et la guerre. À la fin, son corps n'était plus qu'une suture.">
-  <meta name="twitter:image" content="https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg">
+  <meta name="twitter:image" content="https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg?v=2">
   <title>La Suture · Roman de Merveil Hakeem Dianzenza | Hakvision Éditions</title>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#b8952a">
@@ -58,7 +58,7 @@
         "keywords": "violence faite aux femmes, excision, guerre, survie, Afrique, roman africain",
         "image": {
           "@type": "ImageObject",
-          "url": "https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg",
+          "url": "https://maisoneditionhakvision.arenalse22.workers.dev/la_suture_cover.jpg?v=2",
           "description": "Couverture de La Suture, Merveil Hakeem Dianzenza"
         },
         "url": "https://maisoneditionhakvision.arenalse22.workers.dev/la-suture.html",
@@ -167,8 +167,10 @@
       margin-bottom: 16px;
     }
   </style>
-  <link rel="stylesheet" href="edition.css?v=9">
-  <script defer src="edition.min.js?v=9"></script>
+  <link rel="stylesheet" href="edition.css?v=11">
+  <link rel="stylesheet" href="cinema.css?v=1">
+  <script defer src="edition.min.js?v=11"></script>
+  <script type="module" src="hak3d/livre.js?v=1"></script>
 </head>
 <body>
   <a class="ed-skip" href="#lecture">Aller au contenu</a>
@@ -193,7 +195,7 @@
 
   <main>
     <!-- Hero -->
-    <section class="page-hero">
+    <section class="page-hero" style="--ton:#4a1c0c">
       <div class="halo"></div>
       <div class="hero-grid">
         <div>
@@ -221,8 +223,8 @@
             </a>
           </div>
         </div>
-        <div class="hero-visual-card suture-cover-glow">
-          <img src="la_suture_cover.jpg" alt="Couverture La Suture, Merveil Hakeem Dianzenza" loading="eager">
+        <div class="hero-visual-card suture-cover-glow" data-livre="la-suture">
+          <img src="la_suture_cover.jpg?v=2" alt="Couverture La Suture, Merveil Hakeem Dianzenza" loading="eager">
           <p class="media-caption">La Suture · Merveil Hakeem Dianzenza · Hakvision Éditions · 2026</p>
         </div>
       </div>

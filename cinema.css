@@ -1,0 +1,313 @@
+/* Hakvision Éditions · mise en scène du site */
+@font-face{font-family:Marcellus;src:url(polices/marcellus-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Marcellus;src:url(polices/marcellus-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:Literata;src:url(polices/literata-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;font-style:italic;src:url(polices/literata-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;font-weight:600;src:url(polices/literata-latin-600-normal.woff2) format("woff2");font-display:swap}
+:root{--display:Marcellus,Georgia,serif;--serif:Literata,Georgia,serif;--texte:Literata,Georgia,serif;--tukula:#4a150d;--braise:#ff8a3a;--page:#f6efdf;--nuit:#080504;--ink:#0b0706;--ink2:#120c0a;--ink3:#1b120e;--body:#d8cdbd;--rule-light:#f7ecd01c}
+body:not(.kp-page,.ed-release){background:var(--ink)}
+::selection{background:#b3261a;color:#fff3dc}
+
+/* ---- textes : une seule voix sur tout le site */
+.hero-grid h1,.page-hero h1,.section-title,.section-heading h3,.book-info h3,.book-title,.feature-title,.ed-library h1,.ed-controls a,.ed-brand,.prix-title,.form-heading{font-family:var(--display);letter-spacing:-.012em}
+.page-hero h1,.ed-library h1{font-size:clamp(2.5rem,6.2vw,6rem);line-height:1.02;text-wrap:balance}
+.page-hero .lead,.section-lead,.book-info>p,.book-desc,.feature-description,.glow-card p,.section-block p,.portrait-body,.submit-body,.prix-announcement,.dual-columns p{font-family:var(--texte);font-weight:400;font-size:1.05rem;line-height:1.7;color:var(--body)}
+.section-title{font-size:clamp(2.1rem,4.6vw,4.2rem);line-height:1.04;margin-bottom:.42em}
+.section-title+.section-lead,.prix-title{margin-bottom:.42em}
+.book-buy{white-space:nowrap!important}
+.book-actions{flex-wrap:wrap;gap:8px 14px}
+.section-title strong,.hero-word em{font-style:normal;color:var(--gold)}
+.section-label,.eyebrow,.kicker,.book-genre,.hero-top,.feature-eyebrow{font:500 .92rem/1.5 var(--texte)!important;letter-spacing:0!important;text-transform:none!important;color:var(--gold)!important}
+:is(.section-label,.eyebrow,.kicker,.hero-top)::before,:is(.section-label,.eyebrow,.kicker)::after,.section-rule,.hero-top-rule{display:none!important}
+.kicker{background:none!important;border:0!important;padding:0!important}
+
+/* ---- en-tête */
+.ed-top{background:#0b0706e6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:#dbb87b26}
+.ed-brand{font-size:25px;letter-spacing:.01em}
+.ed-brand small{letter-spacing:.02em;text-transform:none;font:400 13px/1.4 var(--texte);margin-top:3px}
+.ed-note{background:var(--tukula);color:#f7dcae}
+@media(max-width:600px){.ed-brand{font-size:21px}.ed-brand small{font-size:12px}}
+
+/* ================= LE FILM ================= */
+.accueil .ed-note{display:none}
+.accueil .ed-top{background:linear-gradient(#080403e6,#08040399 55%,#08040300);border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .4s}
+.accueil.hors-film .ed-top{background:#0b0706f0;border-color:#dbb87b26}
+.accueil .ed-top{position:fixed;left:0;right:0;top:0}
+#film{position:relative;background:var(--nuit);color:#fbf1de;--bas:max(26px,env(safe-area-inset-bottom))}
+#film canvas{display:none}
+.film-ecran{position:relative}
+.film-textes{max-width:1240px;margin:auto;padding:130px var(--gutter) 60px}
+.film-titre{font:400 clamp(3.2rem,11vw,10rem)/.9 var(--display);letter-spacing:-.02em;margin:0;color:#f3d9a4}
+.film-titre span{display:block;font-size:.5em;letter-spacing:.2em;margin-top:.28em}
+.film-devise{font:400 clamp(1.15rem,2vw,1.6rem)/1.4 var(--texte);margin:22px 0 0;color:#efe0c6}
+.sc-genre{font:400 1rem/1.4 var(--texte);color:#f3c987;margin:0 0 8px}
+.sc-titre{font:400 clamp(2.7rem,6.4vw,6.6rem)/.96 var(--display);letter-spacing:-.018em;margin:0;text-wrap:balance}
+.sc-titre span{display:block;font-size:.42em;line-height:1.15;letter-spacing:0;margin-top:.3em;color:#ffe3ae}
+.sc-desc{font:400 clamp(1.06rem,1.35vw,1.28rem)/1.55 var(--texte);max-width:34ch;margin:16px 0 0;color:#f4e8d5;text-wrap:pretty}
+.sc-act{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.fb{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 22px;border-radius:3px;border:1px solid #f6d79e80;color:#fdf3e0;background:#0b070680;font:400 1.02rem/1.2 var(--texte);text-decoration:none;text-shadow:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.fb.plein{background:#f3cf8d;border-color:#f3cf8d;color:#1a0d06}
+.fb:hover{background:#fff0d2;border-color:#fff0d2;color:#1a0d06}
+.fb i{font-size:.82em}
+[data-lecture] .fa-pause,.film-lecture [data-lecture] .fa-play{display:none}
+.film-lecture [data-lecture] .fa-pause{display:inline-block}
+.film-aide,.film-passer,.film-pause,.bib-num,.bib-pied>button{display:none}
+/* sans 3D : une belle page fixe */
+.sc-couv{width:min(100%,340px);border-radius:3px;box-shadow:0 30px 70px #000a}
+.sc:not(.sc-ouverture,.sc-biblio){display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:clamp(24px,5vw,80px);align-items:center;margin:clamp(60px,9vw,130px) 0}
+.film-citation{font:400 clamp(1.5rem,3.4vw,2.9rem)/1.35 var(--texte);max-width:24ch;margin:90px 0;color:#f6e6c8}
+.film-citation cite{display:block;font:400 1rem/1.5 var(--display);margin-top:20px;color:#d9b676}
+.bib-tete{font:400 clamp(2.2rem,5vw,4.4rem)/1 var(--display);margin:0}
+html:not(.film-on) :is(.bib-pied,[data-lecture]){display:none}
+.film-calme{display:none;margin:12px 0 0}
+@media(prefers-reduced-motion:reduce){html:not(.film-on) .film-calme{display:block}}
+@media(max-width:700px){.sc:not(.sc-ouverture,.sc-biblio){grid-template-columns:1fr}.sc-couv{width:210px}}
+
+/* avec 3D */
+.film-on #film{height:845vh;height:845lvh}
+.film-on .film-ecran{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.film-on #film canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.6s ease}
+.film-pret #film canvas{opacity:1}
+.film-on .film-textes{position:absolute;inset:0;z-index:1;max-width:none;padding:0;pointer-events:none}
+.film-on .sc-couv,.film-on .bib-secours{display:none}
+.film-on .film-citation{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.film-on .sc:not(#x){position:absolute;inset:0;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;margin:0;padding:100px clamp(24px,7vw,120px) 60px;visibility:hidden;opacity:0}
+.film-on .sc>*{position:relative;transform:translateY(var(--m,0))}
+.film-on .sc :is(a,button){pointer-events:auto}
+.film-on .sc-txt{max-width:min(46vw,620px);text-shadow:0 2px 30px #000a,0 0 4px #0006}
+.film-on .sc-heros .sc-txt{max-width:min(36vw,500px)}
+.film-on .sc-heros .sc-titre{font-size:clamp(2.6rem,5vw,5rem)}
+.film-on .sc:not(.sc-ouverture,.sc-biblio)::before{content:"";position:absolute;inset:0 38% 0 0;background:linear-gradient(90deg,#070403d1,#0704038c 52%,transparent);z-index:-1}
+.film-on .sc-ouverture:not(#x){visibility:visible;opacity:1}
+/* carton de titre pendant que la 3D arrive, puis le titre reste gravé sur le livre */
+.film-on .sc-ouverture .film-titre{transition:opacity 1s,letter-spacing 2.4s}
+.film-on .sc-ouverture .film-devise{max-width:22ch}
+.film-on .sc-ouverture .film-aide:not(#x){display:block;position:absolute;left:0;right:0;bottom:calc(var(--bas) + 14px);text-align:center;margin:0;font:400 1rem/1.4 var(--texte);color:#e9cfa0;animation:souffle 3.4s ease-in-out infinite}
+@keyframes souffle{50%{opacity:.45}}
+.film-on .film-passer,.film-on .film-pause{position:absolute;z-index:5;bottom:var(--bas);display:flex;align-items:center;justify-content:center;min-width:46px;height:46px;border:1px solid #f6d79e4d;border-radius:23px;background:#0b070699;color:#f7e4bf;font:400 .95rem/1 var(--texte);text-decoration:none;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.film-on .film-passer{right:24px;padding:0 18px}.film-on .film-pause{right:112px}
+.film-pret #film:not([data-scene="0"],[data-scene="5"]) :is(.film-passer,.film-pause){opacity:1;visibility:visible}
+.film-on .ed-top::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:#c5301d;transform-origin:left;transform:scaleX(var(--avance,0));transition:opacity .3s}
+.hors-film .ed-top::after{opacity:0}
+.sonde{position:absolute;visibility:hidden;width:1px;height:100vh;height:100svh}
+/* bibliothèque */
+.film-on .sc-biblio .bib-tete{font-size:clamp(1.7rem,2.6vw,2.4rem)}
+.film-on .sc-biblio:not(#x){align-items:center;justify-content:space-between;text-align:center;padding-top:clamp(96px,13vh,140px);padding-bottom:calc(var(--bas) + 16px)}
+.film-on .bib-pied{display:grid;grid-template-columns:56px minmax(0,560px) 56px;gap:4px 18px;align-items:center;justify-content:center;width:100%}
+.film-on .bib-pied>button{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid #f6d79e66;background:#0b070680;color:#f7dfb2;font-size:1.05rem;cursor:pointer}
+.film-on .bib-pied>button:hover{background:#f3cf8d;color:#1a0d06}
+.bib-titre{font:400 clamp(1.55rem,2.9vw,2.7rem)/1.08 var(--display);margin:0;text-wrap:balance}
+.bib-genre{margin:0 0 4px}
+.film-on .bib-num{display:block;font:400 .95rem/1.4 var(--texte);color:#cbb692;margin:6px 0 0}
+.film-on .bib-pied .sc-act{grid-column:1/-1;justify-content:center;margin-top:12px}
+.film-on .film-calme{display:none}
+
+@media(max-aspect-ratio:82/100){
+ .film-on .sc:not(#x){justify-content:flex-end;padding:90px 22px calc(100lvh - 100svh + 28px)}
+ .film-on .sc-txt,.film-on .sc-heros .sc-txt{max-width:none;width:100%}
+ .film-on .sc-ouverture:not(#x){align-items:stretch}
+ .film-on .sc:not(.sc-ouverture,.sc-biblio)::before{inset:44% 0 0;background:linear-gradient(transparent,#070403cc 48%,#070403f2)}
+ .film-on .sc-titre{font-size:clamp(2.5rem,12.4vw,4rem)}
+ .film-on .sc-kinshasa .sc-titre{font-size:clamp(2.1rem,10.2vw,3.4rem)}
+ .film-on .sc-heros .sc-titre{font-size:clamp(2.05rem,9.8vw,3.2rem)}
+ .film-on .sc-desc{font-size:1.07rem;line-height:1.48;margin-top:11px;max-width:36ch}
+ .film-on .sc-genre{margin-bottom:5px}
+ .film-on .sc-act{margin-top:16px}
+ .film-on .sc-act .fb{flex:1 1 0;padding-inline:12px;white-space:nowrap}
+ .film-on .sc-ouverture{text-align:center}
+ .film-on .sc-ouverture .film-devise{max-width:none;margin:0;font-size:1.22rem}
+ .film-on .sc-ouverture:not(#x){padding-bottom:calc(100lvh - 100svh + 70px)}
+ .film-on .sc-ouverture .film-aide:not(#x){bottom:calc(100lvh - 100svh + 26px)}
+ .film-on .film-pause{display:none}
+ .film-on .film-passer{top:calc(var(--entete,74px) + 10px);bottom:auto;right:14px;height:38px;min-width:0;padding:0 14px}
+ .film-on .sc-biblio:not(#x){justify-content:space-between;padding:calc(var(--entete,74px) + 26px) 14px calc(100lvh - 100svh + 22px)}
+ .film-on .bib-pied{grid-template-columns:48px 1fr 48px;gap:4px 6px}
+ .film-on .bib-pied>button{width:48px;height:48px}
+ .film-on .bib-pied .sc-act{margin:14px 6px 0}
+}
+/* le titre du DOM laisse la place au titre doré du livre */
+.film-pret .sc-ouverture .film-titre{opacity:0;pointer-events:none}
+.film-on:not(.film-pret) .sc-ouverture :is(.sc-act,.film-aide){opacity:0}
+.film-on .sc-ouverture :is(.sc-act,.film-aide){transition:opacity 1s .4s}
+@media(min-aspect-ratio:82/100){
+ .film-on .sc-ouverture .film-titre{font-size:clamp(3.4rem,7.6vw,8rem)}
+ .film-pret .sc-ouverture .film-titre{opacity:1}
+ .film-on .sc-ouverture>*{max-width:52vw}
+ .film-on .sc-ouverture .film-aide{max-width:none}
+}
+
+@media(max-height:560px) and (min-aspect-ratio:82/100){
+ .film-on .sc:not(#x){padding-top:84px;padding-bottom:22px}
+ .film-on .sc-titre,.film-on .sc-heros .sc-titre{font-size:clamp(1.9rem,11vh,3rem)}
+ .film-on .sc-desc{font-size:1rem;margin-top:8px;line-height:1.4}
+ .film-on .sc-act{margin-top:12px}.film-on .sc .fb{min-height:44px;padding:9px 16px}
+ .film-on .sc-ouverture .film-titre{font-size:17vh}.film-on .sc-ouverture .film-aide:not(#x),.film-on .bib-tete,.film-on .bib-num{display:none}
+ .film-on .sc-biblio:not(#x){justify-content:flex-end}
+}
+
+/* générique */
+.generique{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:clamp(34px,4vw,56px) var(--gutter);background:var(--nuit);gap:22px;text-align:center}
+.generique dt{font:400 .95rem/1.4 var(--texte);color:var(--quiet)}
+.generique dd{font:400 clamp(1.25rem,1.9vw,1.75rem)/1.2 var(--display);margin:4px 0 0;color:#f6e3bd}
+@media(max-width:700px){.generique{grid-template-columns:1fr 1fr;gap:26px 14px}}
+
+/* ================= CATALOGUE : livres en volume ================= */
+#catalogue{background:var(--ink)}
+#catalogue .section-inner{max-width:1360px}
+.books-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:58px 34px}
+.book-item{min-width:0}
+.book-cover{overflow:visible;box-shadow:none;margin:0 0 26px;perspective:900px;background:none!important;border:0!important}
+.book-cover:hover{transform:none;box-shadow:none}
+.book-cover::before{content:"";position:absolute;inset:auto 2% -13px 0;height:22px;background:radial-gradient(ellipse at 45% 50%,#000,transparent 70%);filter:blur(5px)}
+.book-cover::after{content:"";position:absolute;inset:1.2% 0 1.2% auto;width:14px;background:repeating-linear-gradient(90deg,#f3e7cd 0 1px,#b9a581 1px 2px);transform-origin:left;transform:translateX(0) rotateY(66deg);opacity:0;transition:opacity .3s}
+.book-cover img{aspect-ratio:2/3;object-fit:cover;border-radius:1px 3px 3px 1px;transform-origin:left center;transform:rotateY(0);transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s;box-shadow:inset 0 0 0 1px #fff1,0 24px 40px -16px #000}
+.book-item:hover .book-cover img,.book-cover:hover img{transform:rotateY(-22deg) translateZ(14px);box-shadow:-2px 0 0 #0006,26px 30px 50px -14px #000}
+.book-title{font-size:1.4rem;line-height:1.14;color:var(--text)}
+.book-desc{font-size:1rem;line-height:1.6;color:var(--body);font-weight:400;margin-bottom:16px}
+.book-genre{margin-bottom:5px!important}
+.book-more{font:400 1rem/1.3 var(--texte)}
+@media(max-width:1180px){.books-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ .books-grid{grid-template-columns:1fr;gap:0}
+ .book-item{display:grid;grid-template-columns:minmax(0,37%) 1fr;column-gap:20px;align-content:start;padding:26px 0;border-bottom:1px solid var(--rule-light)}
+ .book-item>*{grid-column:2}
+ .book-cover{grid-column:1;grid-row:1/span 5;margin:0;align-self:start}
+ .book-cover img{transform:rotateY(-13deg);box-shadow:16px 20px 30px -12px #000}
+ .book-title{font-size:1.38rem;margin-bottom:6px}
+ .book-desc{font-size:1rem;line-height:1.52;margin-bottom:14px}
+ .book-actions{flex-wrap:wrap;gap:8px 16px}
+}
+
+/* partage (manquait sur l'accueil) */
+.hv-share-fab {
+  position: fixed;
+  bottom: 28px; right: 24px;
+  z-index: 1000;
+  display: flex; flex-direction: column; align-items: flex-end;
+}
+.hv-share-btn {
+  display: flex; align-items: center; gap: 9px;
+  background: var(--gold); color: var(--ink);
+  border: none; border-radius: 50px;
+  padding: 11px 20px;
+  font-size: .72rem; font-weight: 700;
+  letter-spacing: .5px; text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(184,149,42,.35);
+  transition: transform .18s, box-shadow .18s, background .18s;
+  font-family: var(--sans, sans-serif);
+}
+.hv-share-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(184,149,42,.5); background: #d4ad3e; }
+.hv-share-btn i { font-size: .95rem; }
+
+.hv-share-menu {
+  display: none; flex-direction: column;
+  background: #1a1818;
+  border: 1px solid rgba(184,149,42,.25);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  min-width: 180px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.6);
+}
+.hv-share-menu.open { display: flex; }
+
+.hv-share-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 18px;
+  font-size: .8rem; font-weight: 500;
+  color: #e8e0d0;
+  text-decoration: none;
+  background: none; border: none; border-bottom: 1px solid rgba(255,255,255,.06);
+  cursor: pointer; text-align: left;
+  font-family: var(--sans, sans-serif);
+  transition: background .15s, color .15s;
+  white-space: nowrap;
+}
+.hv-share-item:last-child { border-bottom: none; }
+.hv-share-item:hover { background: rgba(184,149,42,.12); color: #fff; }
+.hv-share-item i { font-size: 1rem; width: 18px; text-align: center; }
+.hv-share-item.hv-share-wa  i { color: #25D366; }
+.hv-share-item.hv-share-fb  i { color: #1877F2; }
+.hv-share-item.hv-share-tw  i { color: #e8e0d0; }
+.hv-share-item.hv-share-li  i { color: #0A66C2; }
+.hv-share-item.hv-share-cp  i { color: var(--gold,#b8952a); }
+.hv-share-btn{background:#1b100bE6!important;color:#f7dfb2!important;border:1px solid #f6d79e59!important;font:400 .98rem/1 var(--texte)!important;letter-spacing:0!important;text-transform:none!important}
+.accueil:not(.hors-film) .hv-share-fab{display:none}
+
+/* ================= LA MAISON : la page de papier ================= */
+.accueil .portrait-section{background:var(--page);border:0;color:#1a1a1a}
+.accueil .portrait-intro{font:400 clamp(1.7rem,3.3vw,3rem)/1.16 var(--display);color:#1a1a1a;font-style:normal;text-wrap:balance}
+.accueil .portrait-section .section-label{color:#8a2f14!important}
+.accueil .portrait-body,.accueil .portrait-body strong,.accueil .event-text{color:#2b241d}
+.accueil .portrait-body{font-size:1.12rem}
+.accueil .portrait-body strong{font-weight:600}
+.accueil .portrait-events{border-color:#1a1a1a26}
+.accueil .portrait-event{border-color:#1a1a1a1f}
+.accueil .event-year{color:#8a2f14;font:400 1.12rem/1.5 var(--display)}
+.accueil .event-text{font:400 1.02rem/1.55 var(--texte)}
+.accueil .portrait-photo img{filter:none;border-radius:2px;box-shadow:0 40px 70px -30px #3a1a0a99}
+.accueil .portrait-year{display:none}
+.accueil .portrait-section .btn-ghost{color:#1a1a1a;border-color:#1a1a1a66}
+.accueil .portrait-section .btn-ghost:hover{background:#1a1a1a;color:var(--page)}
+
+/* ================= PRIX, ENGAGEMENT, MANUSCRITS ================= */
+.accueil .prix-section{background:radial-gradient(90% 90% at 78% 45%,#6b2412,transparent 62%),var(--tukula);border:0}
+.accueil .prix-title{font-size:clamp(2.2rem,4.8vw,4.6rem);line-height:1.04;font-style:normal}
+.accueil .prix-title strong{color:#ffdc9e;font-weight:400}
+.accueil .prix-section :is(.prix-announcement,.prix-announcement strong){color:#f8e8d2}
+.accueil .prix-section .section-label{color:#ffcf8a!important}
+.accueil .prix-photo-wrap{border:0;box-shadow:0 50px 80px -30px #000c;background:#fff}
+.accueil .prix-photo-caption .name{font-family:var(--display)}
+.accueil .prix-photo-caption .role{color:#f3cf9c;font-family:var(--texte);letter-spacing:0;text-transform:none}
+.accueil .sefa-home-photo{border:0;border-radius:3px}
+.accueil .sefa-home-photo-caption{padding-top:70px;background:linear-gradient(transparent,#080403c7 42%,#080403ee);font:400 1rem/1.45 var(--texte)}
+.accueil .sefa-home-tag{border:0;background:none;padding:0;color:#ffd592;font:400 .95rem/1.4 var(--texte);letter-spacing:0;text-transform:none}
+.accueil .submit-section{background:var(--ink2)}
+.form-note-top,.form-footnote,.submit-form-wrap small,.submit-form-wrap>form>p{font:400 .95rem/1.5 var(--texte)!important}
+.accueil .submit-intro{margin-top:.6em;font:400 1.35rem/1.5 var(--texte);font-style:normal}
+.accueil .submit-cond-key{font:400 1rem/1.5 var(--texte);letter-spacing:0;text-transform:none}
+.accueil .submit-cond-val,.accueil .form-field label{font:400 1rem/1.55 var(--texte);letter-spacing:0;text-transform:none;color:var(--body)}
+
+/* ================= PAGES DES LIVRES ================= */
+main :is(h2,h3,h4):not(.x){font-family:var(--display)!important;font-weight:400!important;font-style:normal!important;letter-spacing:-.01em}
+.section-heading h3{font-size:clamp(2rem,4vw,3.6rem);line-height:1.06}
+.dual-columns h3,.form-heading{font-size:clamp(1.55rem,2.4vw,2.2rem)!important;line-height:1.14}
+.glow-card h4{font-size:1.35rem!important;line-height:1.2}
+.pill-tag{border:0!important;background:none!important;padding:0!important;font:400 1rem/1.5 var(--texte)!important;letter-spacing:0!important;text-transform:none!important;color:var(--gold)!important}
+@media(min-width:900px){.themes-grid{grid-template-columns:repeat(3,1fr)!important}}
+.theme-title{font:400 1.25rem/1.2 var(--display)!important}
+.theme-desc,.stacked-item,.stat-label,blockquote cite,.quote-block cite{font-family:var(--texte)!important;font-size:1rem!important;line-height:1.5!important;letter-spacing:0!important;text-transform:none!important}
+blockquote,blockquote p,.quote-block{font-family:var(--texte)}
+.stat-value,.stat-number,.stat-num{font-family:var(--display)!important;font-weight:400!important}
+.page-hero:not(.slim){min-height:min(860px,88svh);display:flex;align-items:center;background:radial-gradient(60% 80% at 76% 48%,var(--ton,#3d1c0e),transparent 70%),var(--ink)}
+.page-hero:not(.slim)>.hero-grid{width:100%;max-width:1280px;margin-inline:auto}
+.page-hero .halo{display:none}
+.hero-visual-card{position:relative}
+.hero-visual-card.en-3d{overflow:visible!important;background:none!important;border:0!important;box-shadow:none!important;transform:none!important}
+.hero-visual-card.en-3d::before,.hero-visual-card.en-3d::after{display:none!important}
+.hero-visual-card.en-3d>img{opacity:0}
+.livre3d{position:absolute;left:-38%;right:-38%;top:-16%;bottom:4%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.livre3d:active{cursor:grabbing}
+.livre3d canvas{width:100%;height:100%;display:block}
+.en-3d .media-caption{position:relative;text-align:center;background:none!important;border:0!important;font:400 .98rem/1.5 var(--texte);color:var(--body);pointer-events:none}
+.livre3d-aide{display:block;color:var(--gold)}
+@media(max-width:760px){.page-hero:not(.slim){min-height:0;overflow:hidden}.page-hero:not(.slim) .hero-visual-card{order:-1;width:min(62vw,270px);max-width:none;margin:6px auto 0}.livre3d{left:-34%;right:-34%}}
+
+@media(max-width:760px){.page-hero:not(.slim){background:radial-gradient(90% 420px at 50% 230px,var(--ton,#3d1c0e),transparent 74%),var(--ink)}}
+.hero-meta .chip,.book-meta span{font-family:var(--texte);font-size:.98rem}
+.hero-tags span{font:400 1rem/1.5 var(--texte);color:var(--gold)}
+/* ================= BIBLIOTHÈQUE (page Livres) ================= */
+.ed-library .lead{font:400 1.14rem/1.6 var(--texte);color:var(--body)}
+.ed-library>.ed-label,.ed-library .ed-label{font:400 1rem/1.4 var(--texte);letter-spacing:0;text-transform:none}
+.ed-library{background:radial-gradient(70% 60% at 50% 52%,#3d1d0f,transparent 72%),var(--nuit);overflow:hidden}
+.ed-stage.en-3d{max-width:none}
+.ed-stage.en-3d .ed-rail{height:clamp(330px,56svh,600px);perspective:none;cursor:grab}
+.ed-stage.en-3d .ed-rail::before,.ed-stage.en-3d .ed-volume{display:none}
+.ed-stage.en-3d canvas{position:absolute;inset:0;width:100%;height:100%}
+.ed-stage .ed-label{font:400 1rem/1.4 var(--texte);letter-spacing:0;text-transform:none;color:#cbb692}
+.ed-controls button{font-family:var(--texte)}
+.book-card-full{border:0;background:#150e0b}
+.book-card-full>img{border-radius:1px 3px 3px 1px;box-shadow:18px 22px 40px -14px #000}
+
+@media(prefers-reduced-motion:reduce){.film-aide{animation:none!important}}

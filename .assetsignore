@@ -20,3 +20,6 @@ _redirects
 README-SEO.md
 wrangler.toml
 .assetsignore
+
+# Sources de la 3D (compilées dans hak3d/)
+hak3d-src

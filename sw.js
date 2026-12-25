@@ -1,5 +1,5 @@
 // Les adresses publiques de Cloudflare peuvent être sans extension.
-const CACHE = 'hakvision-v9';
+const CACHE = 'hakvision-v10';
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
