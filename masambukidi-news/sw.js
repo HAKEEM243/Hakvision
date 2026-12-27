@@ -3,7 +3,7 @@
  * PWA + Push Notifications — réseau prioritaire pour les pages,
  * cache pour les seuls actifs statiques (images, logos).
  */
-const CACHE_NAME = 'elucco-v5';
+const CACHE_NAME = 'elucco-v6';
 const STATIC_ASSETS = [
   '/manifest.json',
   '/elucco_logo_officiel.png',
@@ -35,6 +35,9 @@ self.addEventListener('fetch', e => {
   // pouvait continuer d'afficher une ancienne reponse (ex: un commentaire
   // deja supprime cote serveur) au lieu de la donnee reelle.
   if (url.pathname.startsWith('/api/')) return;
+
+  // Le film est lu par morceaux : on laisse le navigateur s'en charger.
+  if (url.pathname.endsWith('.mp4')) return;
 
   // Pages HTML (navigation) et JS/CSS : toujours le réseau d'abord,
   // pour que chaque déploiement soit visible immédiatement. Le cache

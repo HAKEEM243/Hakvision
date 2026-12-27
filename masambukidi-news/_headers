@@ -21,3 +21,12 @@
 
 /*.js
   Cache-Control: no-cache, must-revalidate
+
+/*.webp
+  Cache-Control: public, max-age=86400
+
+/*.mp4
+  Cache-Control: public, max-age=604800
+
+/polices/*
+  Cache-Control: public, max-age=31536000, immutable

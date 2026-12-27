@@ -27,6 +27,7 @@ export function escapeHtml(s) {
 
 /** Titre court et lien de destination pour les notifications. */
 const ARTICLE_META = {
+  feat_livre_le_sacre: { title: 'le livre Le sacré est l’apanage du sang africain', url: '/le-sacre-est-l-apanage-du-sang-africain.html' },
   feat_eclipse: { title: 'la ceremonie du 12 aout', url: '/article-eclipse-aout2026.html' },
   feat_mumengi: { title: 'la visite de Didier Mumengi', url: '/article-mumengi-aout2026.html' },
   feat_livre_roi_bassin_kongo: { title: 'le livre Roi du Bassin du Kongo', url: '/article-livre-roi-bassin-kongo.html' },
