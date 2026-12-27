@@ -78,7 +78,7 @@ svg.ic{width:1.15em;height:1.15em;fill:currentColor;flex:none;vertical-align:-.1
 .sortie strong{font:800 clamp(1.9rem,3.2vw,2.75rem)/1.1 var(--titre);color:var(--jaune)}
 .sortie span{font-weight:500}
 @media(max-width:820px){
-  .heros{background:linear-gradient(rgba(20,12,7,.12) 0,rgba(20,12,7,.25) 300px,rgba(20,12,7,.94) 520px),#1c120c url(heros-mobile.webp) center top/auto 760px no-repeat}
+  .heros{background:linear-gradient(rgba(20,12,7,.12) 0,rgba(20,12,7,.25) 300px,rgba(20,12,7,.94) 520px),#1c120c url(heros-mobile.webp) center top/max(100%,440px) auto no-repeat}
   .heros .cadre{grid-template-columns:minmax(0,1fr);gap:38px;padding-top:74px}
 }
 /* Le volume : couverture et tranche réelles, on le tourne du doigt */
