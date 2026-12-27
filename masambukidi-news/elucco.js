@@ -63,7 +63,7 @@ $$('[data-cultes]').forEach(e=>{
 
 /* Vues, j'aime, commentaires */
 const cartes=$$('[data-id]');
-function maj(id,s){$$('[data-id="'+id+'"]').forEach(c=>{const v=$('.vues b',c),a=$('.aime',c),n=$('.nbcom',c);if(v&&s.views!=null)v.textContent=s.views;if(a){if(s.likes!=null)$('b',a).textContent=s.likes;if(s.liked!=null)a.setAttribute('aria-pressed',!!s.liked)}if(n&&s.comments!=null)n.textContent=s.comments})}
+function maj(id,s){$$('[data-id="'+id+'"]').forEach(c=>{const v=$('.vues b',c),a=$('.aime',c),n=$('.nbcom',c);if(v&&s.views!=null)v.textContent=s.views;if(a){if(s.likes!=null)$('b',a).textContent=s.likes;if(s.liked!=null)a.setAttribute('aria-pressed',!!s.liked)}if(n&&s.comments!=null){n.textContent=s.comments;const m=$('.mot',c);if(m)m.textContent=s.comments>1?'commentaires':'commentaire'}})}
 if(cartes.length){
   const ids=[...new Set(cartes.map(c=>c.dataset.id))];
   api('/api/stats?ids='+encodeURIComponent(ids.join(','))).then(r=>r.ok?r.json():{}).then(d=>ids.forEach(i=>d[i]&&maj(i,d[i]))).catch(()=>{});
