@@ -223,6 +223,7 @@ details>summary{cursor:pointer;font-weight:700;color:var(--vert);padding:12px 0}
 .texte ul{list-style:disc;padding-left:1.2em}
 .partage{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-block:26px;border-block:2px solid var(--trait)}
 .partage .bt{min-height:46px;background:var(--linge);color:var(--encre)}.partage .bt:hover{background:#dbe8de}
+.partage [data-partager]{background:var(--vert);color:#fff}.partage [data-partager]:hover{background:var(--vert-fonce)}
 .suite{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
 
 /* Pied de page */
