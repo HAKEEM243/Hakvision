@@ -2,3 +2,6 @@
 # L'ancienne règle "/* /index.html 200" servait quand ELUCCO était une page unique.
 # Le site a maintenant de vraies pages (article-*.html) et Cloudflare la refuse
 # désormais : "Infinite loop detected in this rule".
+/sa-majeste /masambukidi 301
+/sa-majeste.html /masambukidi 301
+/roi /masambukidi 301

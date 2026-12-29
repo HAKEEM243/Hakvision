@@ -27,16 +27,16 @@ export function escapeHtml(s) {
 
 /** Titre court et lien de destination pour les notifications. */
 const ARTICLE_META = {
-  feat_livre_le_sacre: { title: 'le livre Le sacré est l’apanage du sang africain', url: '/le-sacre-est-l-apanage-du-sang-africain.html' },
-  feat_eclipse: { title: 'la ceremonie du 12 aout', url: '/article-eclipse-aout2026.html' },
-  feat_mumengi: { title: 'la visite de Didier Mumengi', url: '/article-mumengi-aout2026.html' },
-  feat_livre_roi_bassin_kongo: { title: 'le livre Roi du Bassin du Kongo', url: '/article-livre-roi-bassin-kongo.html' },
-  feat_1: { title: 'l’article du 6 Mars', url: '/actualites.html' },
-  feat_condoleances_tooro: { title: 'le communiqué royal pour le Royaume de Tooro', url: '/article-condoleances-tooro-sept2026.html' },
+  feat_livre_le_sacre: { title: 'le livre Le sacré est l’apanage du sang africain', url: '/le-sacre-est-l-apanage-du-sang-africain' },
+  feat_eclipse: { title: 'la ceremonie du 12 aout', url: '/article-eclipse-aout2026' },
+  feat_mumengi: { title: 'la visite de Didier Mumengi', url: '/article-mumengi-aout2026' },
+  feat_livre_roi_bassin_kongo: { title: 'le livre Roi du Bassin du Kongo', url: '/article-livre-roi-bassin-kongo' },
+  feat_1: { title: 'l’article du 6 Mars', url: '/actualites' },
+  feat_condoleances_tooro: { title: 'le communiqué royal pour le Royaume de Tooro', url: '/article-condoleances-tooro-sept2026' },
 };
 
 export function articleMeta(id) {
-  return ARTICLE_META[id] || { title: 'une publication', url: '/actualites.html' };
+  return ARTICLE_META[id] || { title: 'une publication', url: '/actualites' };
 }
 
 /** Nom deja utilise par ce visiteur dans un commentaire, sinon un libelle neutre. */

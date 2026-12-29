@@ -110,6 +110,12 @@ $$('.partage').forEach(p=>{
   k?.addEventListener('click',()=>navigator.clipboard.writeText(c).then(()=>avis('Lien copié.'),()=>avis(c)));
 });
 
+/* Bouton Partager : ouvre le partage du téléphone, sinon descend aux boutons */
+$$('[data-partager]').forEach(b=>b.addEventListener('click',async()=>{
+  const p=$('.partage'),u=$('link[rel=canonical]')?.href||location.href;
+  if(navigator.share){try{await navigator.share({title:p?.dataset.titre||document.title,text:p?.dataset.texte||'',url:u})}catch{}}else p?.scrollIntoView({block:'center'});
+}));
+
 /* Photos et vidéos en grand */
 let D,images=[],ici=0;
 function fenetre(){

@@ -3,11 +3,11 @@
  * PWA + Push Notifications — réseau prioritaire pour les pages,
  * cache pour les seuls actifs statiques (images, logos).
  */
-const CACHE_NAME = 'elucco-v6';
+const CACHE_NAME = 'elucco-v7';
 const STATIC_ASSETS = [
   '/manifest.json',
   '/elucco_logo_officiel.png',
-  '/masambukidi_armoiries.png',
+  '/armoiries.webp',
 ];
 
 self.addEventListener('install', e => {
